@@ -2,43 +2,87 @@
 // ----------------------------------------------------
 // Project Method: Fnd_Hook_Shell_Sort
 
-// A hook for setting up Foundation's Sort dialog before it's displayed.
-// Call Fnd_Gen_CurrentTable to determine the table in use.
+// This hook is called when the Sort command is chosen, from the toolbar or the menu.
 
-// Method Type: Public
+// Add the fields to sort by. Foundation then displays its Sort dialog, or 4D's Order By
+//   editor if Option (Alt on Windows) was held down when the command was chosen.
+
+// $currentTable_ptr is the table in use, and $option_b is True if Option was held down.
+
+// Set $doAction_b to False in your code to stop Foundation's action, for instance
+//   to show your own dialog instead.
+
+// Access: Shared
 
 // Parameters: None
 
 // Returns: Nothing
+
+// Created by Foundation on Dec 1, 2026.
+//   Foundation calls this hook. Put your code between the markers; the rest may be updated.
+//   Keep it shared: Foundation calls it from the component.
 // ----------------------------------------------------
-C_OBJECT($es)
-C_BOOLEAN($usingFndOut_b)
+
+// Set by Foundation for your code.
+var $option_b : Boolean
+var $doAction_b : Boolean
+var $currentTable_ptr : Pointer
+
+$option_b:=Macintosh option down  // Also works for the Windows Alt key.
+$currentTable_ptr:=Fnd_Gen_CurrentTable
+$doAction_b:=True  // Foundation's action, after your code, runs while this is True.
+
+//MARK: Example code
+// See https://foundation.open4dshell.com/docs/sort
+
+//Case of 
+//	: ($option_b)
+//		// 4D's Order By editor needs no setup.
+//		
+//	: ($currentTable_ptr=(->[MyTable]))
+//		Fnd_Sort_AddTable($currentTable_ptr)
+//		Fnd_Sort_AddSeparator
+//		Fnd_Sort_AddField(->[MyOtherTable]MyField)
+//End case 
+
+//MARK:- Your code
+
+// Your previous code, kept so you can move it into the lines above by hand. Foundation does not run it.
+// C_OBJECT($es)
+// C_BOOLEAN($usingFndOut_b)
 
 
 
 
-If (Macintosh option down)  // Also works for the Windows' Alt key.
-	Fnd_Menu_SortOrderEditor  // Display 4D's Order By Editor.
-	
-Else 
-	// Case of                                                        --Example Code--
-	//     : (Fnd_Gen_CurrentTable=(->[People]))
-	//         Fnd_Sort_AddTable (Fnd_Gen_CurrentTable )
-	//         Fnd_Sort_AddSeparator 
-	//         Fnd_Sort_AddField (->[Companies]Company Name)
-	// End case 
-	
-	$usingFndOut_b:=Fnd_Gen_ComponentInfo("Fnd_Out"; "state")="active"
-	If ($usingFndOut_b)
-		Fnd_Out_SynchroniseSelection
-		Fnd_Sort_Display  // Display Foundation's Sort dialog.
-		Form.listData:=Create entity selection(Fnd_Gen_CurrentTable->).copy()
-		Fnd_Out_Update
+// If (Macintosh option down)  // Also works for the Windows' Alt key.
+// 	Fnd_Menu_SortOrderEditor  // Display 4D's Order By Editor.
+// 	
+// Else 
+// Case of                                                        --Example Code--
+//     : (Fnd_Gen_CurrentTable=(->[People]))
+//         Fnd_Sort_AddTable (Fnd_Gen_CurrentTable )
+//         Fnd_Sort_AddSeparator 
+//         Fnd_Sort_AddField (->[Companies]Company Name)
+// End case 
+// 	
+// 	$usingFndOut_b:=Fnd_Gen_ComponentInfo("Fnd_Out"; "state")="active"
+// 	If ($usingFndOut_b)
+// 		Fnd_Out_SynchroniseSelection
+// 		Fnd_Sort_Display  // Display Foundation's Sort dialog.
+// 		Form.listData:=Create entity selection(Fnd_Gen_CurrentTable->).copy()
+// 		Fnd_Out_Update
+// 	Else 
+// 		Fnd_Sort_Display  // Display Foundation's Sort dialog.
+// 	End if 
+// 	
+// End if 
+
+//MARK:- End of your code
+
+If ($doAction_b)
+	If ($option_b)
+		Fnd_Menu_SortOrderEditor  // Display 4D's Order By editor.
 	Else 
 		Fnd_Sort_Display  // Display Foundation's Sort dialog.
 	End if 
-	
 End if 
-
-
-

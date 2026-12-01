@@ -64,6 +64,8 @@ ARRAY TEXT(INVOICES_CONTACTNAMES_AT; 0)
 ARRAY TEXT(INVOICES_TERMSPOPUP_AT; 0)
 
 // Parameters
-C_LONGINT(Invoices_SelectContact; $0)
-
-C_TEXT(Invoices_GetContactInfo; $0)
+If (False)  // Parameter declarations should never be run
+	C_LONGINT(Invoices_SelectContact; $0)
+	
+	C_TEXT(Invoices_GetContactInfo; $0)
+End if

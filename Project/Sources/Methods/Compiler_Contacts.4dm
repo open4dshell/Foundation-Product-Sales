@@ -47,10 +47,12 @@ ARRAY TEXT(CONTACTS_COUNTRYPOPUP_AT; 0)
 ARRAY POINTER(Contacts_FindFields_aptr; 0)
 
 // Parameters
-C_TEXT(Contacts_FullName; $0)
-
-C_TEXT(Contacts_FullAddress; $0)
-C_BOOLEAN(Contacts_FullAddress; $1; $2)
-
-C_BOOLEAN(Contacts_IsUSA; $0)
-C_TEXT(Contacts_IsUSA; $1)
+If (False)  // Parameter declarations should never be run
+	C_TEXT(Contacts_FullName; $0)
+	
+	C_TEXT(Contacts_FullAddress; $0)
+	C_BOOLEAN(Contacts_FullAddress; $1; $2)
+	
+	C_BOOLEAN(Contacts_IsUSA; $0)
+	C_TEXT(Contacts_IsUSA; $1)
+End if

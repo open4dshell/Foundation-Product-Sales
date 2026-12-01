@@ -6,8 +6,4 @@
 
 //Toolbar Component - © mitchenall.com 2002
 
-
-Case of 
-	: (Form event code=On Clicked)
-		Fnd_Tlbr_Button_OnShortcut("W")
-End case 
+Fnd_Tlbr_Button_OnShortcut("W")

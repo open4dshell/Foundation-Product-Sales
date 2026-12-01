@@ -2,19 +2,38 @@
 // ----------------------------------------------------
 // Project Method: Fnd_Hook_Shell_Startup
 
+// This hook is called while the startup dialog is displayed.
+
+// Put your startup code here. You can also run startup code before or after
+//   the call to Fnd_Shell_OnStartup in your On Startup database method.
+
+// Access: Shared
+
+// Parameters: None
+
+// Returns: Nothing
+
+// Created by Foundation on Dec 1, 2026.
+//   Foundation calls this hook. Put your code between the markers; the rest may be updated.
+//   Keep it shared: Foundation calls it from the component.
+// ----------------------------------------------------
+
+//MARK: Example code
+// See https://foundation.open4dshell.com/docs/io
+
+//If (Fnd_Pref_GetBoolean("Display My Table at Startup"; True))
+//	Fnd_IO_DisplayTable(->[MyTable])
+//End if 
+
+//MARK:- Your code
+
 // Place any startup code here that you want to run while the startup
 //   dialog is displayed.
 // You can also call your startup stuff before or after Fnd_Shell_OnStartup
 //   is called from the On Startup database method.
 
-// Method Type: Public
-
-// Parameters: None
-
-// Returns: Nothing
 // Modified by Dave Batton on Aug 29, 2004
 //   Added some code to handle money formats.
-// ----------------------------------------------------
 
 var $testString_t; $decimal_t : Text
 var $i; $delayUntilTicks_i : Integer
@@ -75,12 +94,8 @@ Fnd_Shell_ExcludeFromQuit("Internal Time Process")
 Fnd_Shell_ExcludeFromQuit("Log Flusher")
 Fnd_Shell_ExcludeFromQuit("Log Maintenance")
 Fnd_Shell_ExcludeFromQuit("Log Writer")
-//  2026-08-06T00:00 : REL-267: Sched_Dispatch is the worker that Sched.register
-//  remaps "Sched_Loop" targets onto. cs.Sched excludes it dynamically too, but
-//  list it here alongside Sched_Loop so the static list stays complete.
 Fnd_Shell_ExcludeFromQuit("Sched_Dispatch")
 Fnd_Shell_ExcludeFromQuit("Sched_Loop")
-Fnd_Shell_ExcludeFromQuit("$Fnd_FCS_SchedStart")
 Fnd_Shell_ExcludeFromQuit("Spare Process 0")
 Fnd_Shell_ExcludeFromQuit("Spare Process 1")
 Fnd_Shell_ExcludeFromQuit("Spare Process 2")
@@ -206,7 +221,6 @@ If (Find in array($Components_at; "ORD - Code Analysis")>0)
 	End if 
 End if 
 
+Fnd_Dev_SchedStart  // Started last; Foundation excludes its watcher from quit
 
-
-Fnd_FCS_SchedStart  // Started last
-
+//MARK:- End of your code

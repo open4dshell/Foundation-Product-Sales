@@ -15,6 +15,28 @@
 //   Foundation keeps this method current. Do not edit it.
 // ----------------------------------------------------
 
+// The toolbar's button pictures, used by Fnd_Host_Tlbr_SetBtnPict and the toolbar form.
+var Fnd_Tlbr_ButtonImage1_pic : Picture
+var Fnd_Tlbr_ButtonImage2_pic : Picture
+var Fnd_Tlbr_ButtonImage3_pic : Picture
+var Fnd_Tlbr_ButtonImage4_pic : Picture
+var Fnd_Tlbr_ButtonImage5_pic : Picture
+var Fnd_Tlbr_ButtonImage6_pic : Picture
+var Fnd_Tlbr_ButtonImage7_pic : Picture
+var Fnd_Tlbr_ButtonImage8_pic : Picture
+var Fnd_Tlbr_ButtonImage9_pic : Picture
+var Fnd_Tlbr_ButtonImage10_pic : Picture
+var Fnd_Tlbr_ButtonImage11_pic : Picture
+var Fnd_Tlbr_ButtonImage12_pic : Picture
+var Fnd_Tlbr_ButtonImage13_pic : Picture
+var Fnd_Tlbr_ButtonImage14_pic : Picture
+var Fnd_Tlbr_ButtonImage15_pic : Picture
+var Fnd_Tlbr_ButtonImage16_pic : Picture
+var Fnd_Tlbr_ButtonImage17_pic : Picture
+var Fnd_Tlbr_ButtonImage18_pic : Picture
+var Fnd_Tlbr_ButtonImage19_pic : Picture
+var Fnd_Tlbr_ButtonImage20_pic : Picture
+
 // The typing block below suits the 4D that generated this method.
 // Direct typing (4D 20 R4 and later) needs it wrapped in /* */;
 //   the lower compilation paths on earlier versions need it active.

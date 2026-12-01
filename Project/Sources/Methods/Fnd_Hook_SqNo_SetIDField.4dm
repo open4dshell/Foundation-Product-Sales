@@ -1,32 +1,38 @@
 //%attributes = {"invisible":true,"shared":true,"folder":"Fnd_Project_Methods","lang":"en"}
 // ----------------------------------------------------
-// Project Method: Fnd_Hook_SqNo_SetIDField (->table) --> Pointer
+// Project Method: Fnd_Hook_SqNo_SetIDField ($table_ptr) --> Pointer
 
-// Foundation's Sequence Number routines (specifically the Fnd_SqNo_SetRecordID
-//   method) assume the first field for every table is the table's key field. If this is
-//   not the case, you can show Foundation any table's key field here.
-// The key field must be a long integer and must be indexed.
-// Return a nil pointer to use the first field of the table.
+// Foundation's Sequence Number routines (specifically the Fnd_SqNo_SetRecordID method) assume
+//   the first field for every table is the table's key field.
 
-// Method Type: Public
+// If this is not the case, show Foundation any table's key field here. The key field must be a
+//   long integer and must be indexed. Return a nil pointer to use the first field of the table.
 
-// Parameters: 
-//   $1 : Pointer : The table in question.
+// Access: Shared
 
-// Returns: 
-//   $0 : Pointer : A pointer to the table's key field
+// Parameters:
+//   $table_ptr : Pointer : The table in question
+
+// Returns:
+//   $keyField_ptr : Pointer : A pointer to the table's key field
+
+// Created by Foundation on Dec 1, 2026.
+//   Foundation calls this hook. Put your code between the markers; the rest may be updated.
+//   Keep it shared: Foundation calls it from the component.
 // ----------------------------------------------------
 
-C_POINTER($0; $1; $table_ptr; $keyField_ptr)
+#DECLARE($table_ptr : Pointer)->$keyField_ptr : Pointer
 
-$table_ptr:=$1
+//MARK: Example code
+// See https://foundation.open4dshell.com/docs/sqno
 
-Case of 
-		// Example code. Needed only when the key field is not the first
-		//   field created for the table pointed to by $table_ptr.
-		
-		//: ($table_ptr=(->[People]))
-		//   $keyField_ptr:=->[People]ID
-End case 
+//Case of 
+//	: ($table_ptr=(->[MyTable]))
+//		$keyField_ptr:=->[MyTable]ID  // Needed only when the key is not the first field created
+//End case 
 
-$0:=$keyField_ptr
+//MARK:- Your code
+
+
+
+//MARK:- End of your code

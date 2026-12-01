@@ -2,22 +2,21 @@
 // ----------------------------------------------------
 // Project Method: Fnd_Hook_IO_OnValidate ($table_ptr; $formName_t)
 
-// Put here what an input form did in its On Validate event.
+// Foundation calls this hook when an input form's record is about to be saved: from On
+//   Validate when the form is opened with MODIFY RECORD or ADD RECORD, and directly when it is
+//   opened with DIALOG (where On Validate never fires).
 
-// Foundation opens an input form with DIALOG when the form allows it, and On Validate never
-//   fires under DIALOG, so Foundation calls this hook instead, just before it saves the record.
-//   In the form, keep
-//      : (Form event code=On Validate)
-//         Fnd_Hook_IO_OnValidate(Current form table; Current form name)
-//   so the code runs whichever way the form is opened. A form that handles On Validate without
-//   calling this hook keeps opening with MODIFY RECORD.
+// Put here what a form did in On Validate. The form itself needs no On Validate branch, and
+//   one that calls this hook from its own branch runs it twice.
 // This hook cannot refuse a save: use Fnd_Hook_IO_InputFormButton for that.
+// $table_ptr is nil for a project form. Foundation does not open project forms, so a project
+//   form calls this hook itself (both parameters are optional).
 
 // Access: Shared
 
 // Parameters:
-//   $table_ptr : Pointer : The form's table
-//   $formName_t : Text : The form's name
+//   $table_ptr : Pointer : The form's table, or a nil pointer for a project form (optional)
+//   $formName_t : Text : The form's name (optional)
 
 // Returns: Nothing
 
@@ -33,14 +32,12 @@ var $params_i : Integer
 $params_i:=Count parameters
 
 If ($params_i<1)
-	$table_ptr:=Fnd_Gen_CurrentTable
+	$table_ptr:=Current form table
 End if 
-
 
 If ($params_i<2)
 	$formName_t:=Current form name
 End if 
-
 
 //MARK: Example code
 // See https://foundation.open4dshell.com/docs/io
@@ -50,6 +47,11 @@ End if
 //		Case of 
 //			: ($formName_t="Input")
 //				[MyTable]Modified:=Current date
+//		End case 
+//	: (Is nil pointer($table_ptr))  // A project form
+//		Case of 
+//			: ($formName_t="MyDialog")
+//				LOG EVENT(Into system standard outputs; "MyDialog accepted")
 //		End case 
 //End case 
 
@@ -68,7 +70,5 @@ Case of
 				VALIDATE TRANSACTION
 		End case 
 End case 
-
-
 
 //MARK:- End of your code

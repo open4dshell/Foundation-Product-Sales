@@ -18,7 +18,6 @@
 		"7/out": "dialog",
 		"7/selectproduct": "dialog",
 		"8/input": "dialog",
-		"0/_matrix_testing": "dialog",
 		"0/fnd_io_inputform": "dialog",
 		"0/fnd_io_inputtemplate": "dialog",
 		"0/fnd_io_outputtemplate": "dialog",
@@ -134,12 +133,6 @@
 			"table": 8,
 			"tableName": "CompanyInfo",
 			"form": "Input",
-			"route": "dialog"
-		},
-		{
-			"table": 0,
-			"tableName": "",
-			"form": "_Matrix_Testing",
 			"route": "dialog"
 		},
 		{

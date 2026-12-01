@@ -38,4 +38,6 @@ ARRAY REAL(LINEITEMS_PRODUCTPRICES_AR; 0)
 
 // Parameters
 
-C_LONGINT(LineItems_SelectProduct; $0)
+If (False)  // Parameter declarations should never be run
+	C_LONGINT(LineItems_SelectProduct; $0)
+End if

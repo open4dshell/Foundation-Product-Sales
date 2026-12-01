@@ -2,17 +2,29 @@
 // ----------------------------------------------------
 // Project Method: Fnd_Hook_List_SetEditableLists
 
-// Use this method to specify the names of the editable lists.  The lists
-//   named here will be available in the List Editor window.
+// Foundation calls this hook to learn which lists the List Editor window offers.
 
-// Method Type: Public
+// Call Fnd_List_AddToListEditor once for each list to make available in the List Editor.
+
+// Access: Shared
 
 // Parameters: None
 
 // Returns: Nothing
+
+// Created by Foundation on Dec 1, 2026.
+//   Foundation calls this hook. Put your code between the markers; the rest may be updated.
+//   Keep it shared: Foundation calls it from the component.
 // ----------------------------------------------------
 
-// Use the Fnd_List_AddToListEditor command here to add lists to the List Editor.
+//MARK: Example code
+// See https://foundation.open4dshell.com/docs/list
+
+//Fnd_List_AddToListEditor("My List")
+
+//MARK:- Your code
+
+// Use this method to specify the names of the editable lists.  The lists
 
 Case of 
 	: (Fnd_Loc_LanguageCode="FR")
@@ -22,3 +34,5 @@ Case of
 		Fnd_List_AddToListEditor("Countries (EN)")
 		Fnd_List_AddToListEditor("Invoice Terms (EN)")
 End case 
+
+//MARK:- End of your code

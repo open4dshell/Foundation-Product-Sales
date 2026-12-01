@@ -16,9 +16,10 @@ and the About box.
 
 ## Reporting problems
 
-Open an Issue in this repository; the Problem template asks for your 4D
-version and Foundation target. During the Foundation 6 beta this is also the
-place for Foundation problems found through this database.
+Open an Issue in this repository for a problem with this database; the
+Problem template asks for your 4D version and Foundation target. A problem
+with Foundation itself belongs in
+[Foundation-Shell's Issues](https://github.com/open4dshell/Foundation-Shell/issues).
 
 ## Licence
 

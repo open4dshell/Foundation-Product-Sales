@@ -1,18 +1,4 @@
 {
-	"Fnd_FCS": {
-		"methods": [
-			"Fnd_FCS_CompilationPath",
-			"Fnd_FCS_CompilerCheck",
-			"Fnd_FCS_CompilerCheckOnErr",
-			"Fnd_FCS_RequestEcho",
-			"Fnd_FCS_SchedRelaunch",
-			"Fnd_FCS_SchedStart",
-			"Fnd_FCS_SchedStop",
-			"Fnd_FCS_TestRunner",
-			"Fnd_FCS_TestRunnerOnErr",
-			"Fnd_FCS_WriteFailedResult"
-		]
-	},
 	"Fnd_Forms": {
 		"forms": [
 			"Preferences"
@@ -56,13 +42,9 @@
 			"Fnd_Host_SaveList",
 			"Fnd_Host_Tlbr_ButtonClck",
 			"Fnd_Host_Tlbr_SetBtnPict",
-			"Fnd_Host_Tlbr_SetMessage",
 			"Fnd_Test_Assert",
 			"Fnd_Test_Begin",
 			"Fnd_Test_End",
-			"Fnd_Test_Logging",
-			"Fnd_Test_LogServer",
-			"Fnd_Test_Release",
 			"Fnd_Test_Stamp",
 			"Fnd_Test_Variadics"
 		]
@@ -93,20 +75,11 @@
 	},
 	"Foundation 5": {
 		"groups": [
-			"Fnd_FCS",
 			"Fnd_Forms",
 			"Fnd_Project_Methods",
 			"Fnd_Tables"
 		]
 	},
-	"iLB ListMagic": {
-		"groups": [
-			"iLB_Forms",
-			"iLB_Project_Methods"
-		]
-	},
-	"iLB_Forms": {},
-	"iLB_Project_Methods": {},
 	"Product Sales": {
 		"groups": [
 			"Forms",
@@ -118,13 +91,12 @@
 		"methods": [
 			"aaa_Test",
 			"Company_EditSettings",
-			"Compiler_Arrays",
 			"Compiler_Company",
 			"Compiler_Contacts",
+			"Compiler_Fnd_Test",
 			"Compiler_General",
 			"Compiler_Invoices",
 			"Compiler_LineItems",
-			"Compiler_Methods",
 			"Compiler_Products",
 			"Contacts_FullAddress",
 			"Contacts_FullName",

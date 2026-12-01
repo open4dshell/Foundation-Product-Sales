@@ -3,30 +3,33 @@
 // Project Method: Fnd_Hook_IO_DisplayRecord
 
 // This hook is called just before an input window is displayed.
-// Here you can set the window title or position, or specify the
-//   input form to use.
 
-// Method Type: Public
+// Set the window title or position, or specify the input form to use.
+// Fnd_Gen_CurrentTable returns the current table.
+
+// Access: Shared
 
 // Parameters: None
 
 // Returns: Nothing
+
+// Created by Foundation on Dec 1, 2026.
+//   Foundation calls this hook. Put your code between the markers; the rest may be updated.
+//   Keep it shared: Foundation calls it from the component.
 // ----------------------------------------------------
 
-// Example Code
-//Case of 
-//: (Fnd_Gen_CurrentTable =(->[Products]))
-//Fnd_Wnd_Title ([Products]Product Name)
+//MARK: Example code
+// See https://foundation.open4dshell.com/docs/io
 
+//Case of 
+//	: (Fnd_Gen_CurrentTable=(->[MyTable]))
+//		Fnd_Wnd_Title("My record: "+[MyTable]MyNameField)
+//		Fnd_Wnd_Type(Plain fixed size window)
+//		Fnd_Wnd_CloseBox(False)
+//		Fnd_IO_DisplayNavButtons(False)
 //End case 
 
-
-
-
-
-
-
-
+//MARK:- Your code
 
 Case of 
 	: (Fnd_Gen_CurrentTable=(->[CompanyInfo]))
@@ -44,3 +47,5 @@ Case of
 		End if 
 		
 End case 
+
+//MARK:- End of your code

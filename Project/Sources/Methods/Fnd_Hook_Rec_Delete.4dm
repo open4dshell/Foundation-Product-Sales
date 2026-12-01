@@ -2,28 +2,43 @@
 // ----------------------------------------------------
 // Project Method: Fnd_Hook_Rec_Delete --> Boolean
 
-// A hook that gets called before Foundation attempts to delete any records.
-// Return True to allow Foundation to display a warning and delete the records.
-// Return False if you want to handle the process yourself.
+// This hook is called before Foundation attempts to delete any records.
 
-// Call Fnd_Gen_CurrentTable to determine the table in use.
-// The "UserSet" set contains the records the user wants to delete.
+// Return True to allow Foundation to display a warning and delete the records; return False to
+//   handle the process yourself. Fnd_Gen_CurrentTable returns the table in use, and the "UserSet"
+//   set contains the records the user wants to delete.
 
-// Method Type: Public
+// Access: Shared
 
 // Parameters: None
 
 // Returns:
-//   $0 : Boolean : Allow Foundation to handle the request?
+//   $allow_b : Boolean : Allow Foundation to handle the request?
+
+// Created by Foundation on Dec 1, 2026.
+//   Foundation calls this hook. Put your code between the markers; the rest may be updated.
+//   Keep it shared: Foundation calls it from the component.
 // ----------------------------------------------------
 
-C_BOOLEAN($0)
+#DECLARE()->$allow_b : Boolean
 
-$0:=True  // Let Foundation handle it.
+//MARK: Example code
+// See https://foundation.open4dshell.com/docs/rec
+
+//If (Fnd_Gen_CurrentTable=(->[MyTable]))
+//	// Handle the deletion yourself, then prevent Foundation's.
+//	$allow_b:=False
+//End if 
+
+$allow_b:=True  // True = let Foundation display the warning and delete the records.
+
+//MARK:- Your code
 
 
-If (True)
-	// do something
-Else 
-	// do something else
-End if 
+// If (True)
+// do something
+// Else 
+// do something else
+// End if 
+
+//MARK:- End of your code

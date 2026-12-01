@@ -13,6 +13,7 @@
 		"onLoad",
 		"onValidate",
 		"onClick",
+		"onOutsideCall",
 		"onActivate",
 		"onGettingFocus",
 		"onDataChange",
@@ -47,7 +48,7 @@
 					"left": 81,
 					"width": 52,
 					"height": 16,
-					"dataSource": "[Invoices:6]Invoice Number:3",
+					"dataSource": "[Invoices:6]InvoiceNumber:3",
 					"dataSourceTypeHint": "integer",
 					"class": "LargeField",
 					"textAlign": "left",
@@ -72,7 +73,7 @@
 					"left": 399,
 					"width": 82,
 					"height": 16,
-					"dataSource": "[Invoices:6]Invoice Date:4",
+					"dataSource": "[Invoices:6]InvoiceDate:4",
 					"dataSourceTypeHint": "date",
 					"class": "LargeField",
 					"textAlign": "left",
@@ -462,5 +463,9 @@
 			"View 8": {},
 			"View 9": {}
 		}
+	},
+	"$4d": {
+		"version": "1",
+		"kind": "form"
 	}
 }

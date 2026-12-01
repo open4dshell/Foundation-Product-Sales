@@ -2,36 +2,83 @@
 // ----------------------------------------------------
 // Project Method: Fnd_Hook_Shell_Find
 
-// A hook for setting up Foundation's Find dialog before it's displayed.
-// Call Fnd_Gen_CurrentTable to determine the table in use.
+// This hook is called when the Find command is chosen, from the toolbar or the menu.
 
-// Method Type: Public
+// Add the fields to search. Foundation then displays its Find dialog, or 4D's Query
+//   Editor if Option (Alt on Windows) was held down when the command was chosen.
+
+// $currentTable_ptr is the table in use, and $option_b is True if Option was held down.
+
+// A method you name in Fnd_Find_AddCustom must be shared ("Shared by components and
+//   host database"): Foundation runs it from the component, which cannot see a method that is not.
+
+// Set $doAction_b to False in your code to stop Foundation's action, for instance
+//   to show your own dialog instead.
+
+// Access: Shared
 
 // Parameters: None
 
 // Returns: Nothing
+
+// Created by Foundation on Dec 1, 2026.
+//   Foundation calls this hook. Put your code between the markers; the rest may be updated.
+//   Keep it shared: Foundation calls it from the component.
 // ----------------------------------------------------
 
+// Set by Foundation for your code.
+var $option_b : Boolean
+var $doAction_b : Boolean
+var $currentTable_ptr : Pointer
+
+$option_b:=Macintosh option down  // Also works for the Windows Alt key.
+$currentTable_ptr:=Fnd_Gen_CurrentTable
+$doAction_b:=True  // Foundation's action, after your code, runs while this is True.
+
+//MARK: Example code
+// See https://foundation.open4dshell.com/docs/find
+
+//Case of 
+//	: ($option_b)
+//		// 4D's Query Editor needs no setup.
+//		
+//	: ($currentTable_ptr=(->[MyTable]))
+//		ARRAY POINTER($nameFields_aptr; 2)  // A local array lasts until the dialog has closed.
+//		$nameFields_aptr{1}:=->[MyTable]FirstName
+//		$nameFields_aptr{2}:=->[MyTable]LastName
+//		Fnd_Find_AddMultiField(->$nameFields_aptr; "Any name")
+//		Fnd_Find_AddSeparator
+//		Fnd_Find_AddTable($currentTable_ptr)
+//		Fnd_Find_AddCustom("My Search"; "MyMethod")
+//End case 
+
+//MARK:- Your code
+
 Case of 
-	: (Macintosh option down)  // Also works for the Windows' Alt key.
-		Fnd_Menu_QueryEditor  // Display 4D's Query Editor.
+	: ($option_b)  // 4D's Query Editor needs no setup.
 		
-	: (Fnd_Gen_CurrentTable=(->[Contacts]))
-		ARRAY POINTER(Contacts_FindFields_aptr; 3)
-		Contacts_FindFields_aptr{1}:=->[Contacts]FirstName
-		Contacts_FindFields_aptr{2}:=->[Contacts]LastName
-		Contacts_FindFields_aptr{3}:=->[Contacts]Company
-		Fnd_Find_AddMultiField(->Contacts_FindFields_aptr; Fnd_Loc_GetString("Loc_Contacts"; "AnyNameField"))
+	: ($currentTable_ptr=(->[Contacts]))
+		ARRAY POINTER($nameFields_aptr; 3)  // A local array lasts until the dialog has closed.
+		$nameFields_aptr{1}:=->[Contacts]FirstName
+		$nameFields_aptr{2}:=->[Contacts]LastName
+		$nameFields_aptr{3}:=->[Contacts]Company
+		Fnd_Find_AddMultiField(->$nameFields_aptr; Fnd_Loc_GetString("Loc_Contacts"; "AnyNameField"))
 		Fnd_Find_AddSeparator
 		
-		Fnd_Find_AddTable(Fnd_Gen_CurrentTable)
+		Fnd_Find_AddTable($currentTable_ptr)
 		Fnd_Find_AddSeparator
 		Fnd_Find_AddField(->[Invoices]InvoiceNumber)
 		
-		Fnd_Find_Display
-		ARRAY POINTER(Contacts_FindFields_aptr; 0)  // Clear the array.
-		
-	Else 
-		Fnd_Find_Display
 End case 
 
+
+
+//MARK:- End of your code
+
+If ($doAction_b)
+	If ($option_b)
+		Fnd_Menu_QueryEditor(True)  // Display 4D's Query Editor; True skips the Query Editor hook.
+	Else 
+		Fnd_Find_Display  // Display Foundation's Find dialog.
+	End if 
+End if 

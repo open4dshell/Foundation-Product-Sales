@@ -8,6 +8,7 @@
 	"markerBreak": 85,
 	"markerFooter": 117,
 	"events": [
+		"onLoad",
 		"onPrintingDetail"
 	],
 	"method": "method.4dm",
@@ -50,7 +51,7 @@
 					"left": 123,
 					"width": 120,
 					"height": 12,
-					"dataSource": "[Products:5]Product Name:3",
+					"dataSource": "[Products:5]ProductName:3",
 					"stroke": "#000000",
 					"class": "ReportData",
 					"textAlign": "left",
@@ -130,7 +131,7 @@
 					"width": 63,
 					"height": 12,
 					"sizingY": "move",
-					"dataSource": "[Products:5]List Price:5",
+					"dataSource": "[Products:5]ListPrice:5",
 					"dataSourceTypeHint": "number",
 					"stroke": "#000000",
 					"class": "ReportData",
@@ -147,7 +148,7 @@
 					"left": 51,
 					"width": 70,
 					"height": 12,
-					"dataSource": "[Products:5]Product Number:2",
+					"dataSource": "[Products:5]ProductNumber:2",
 					"stroke": "#000000",
 					"class": "ReportData",
 					"textAlign": "left",
@@ -177,5 +178,9 @@
 			"View 8": {},
 			"View 9": {}
 		}
+	},
+	"$4d": {
+		"version": "1",
+		"kind": "form"
 	}
 }
