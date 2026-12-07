@@ -38,23 +38,6 @@ Fnd_Out_Active(True)  // Lists open in the Fnd_Out form; call Fnd_Out_Active(Fal
 
 //MARK:- Your code
 
-// Your previous code, kept so you can move it into the lines above by hand. Foundation does not run it.
-// Use Fnd_Gen_CurrentTable to determine the current table.
-//   It returns a pointer to the table this window is displaying.
-
-// To change the default output form:
-//  Fnd_IO_OutputFormName ("MyOutput")
-
-// Examples of commands to modify the toolbar:
-//   Fnd_IO_ToolbarIconGroup ("Card")  ` Options: Bold/Card/Native
-//   Fnd_Tlbr_Style ("Small1")  ` Options: Large/Small1/Small2
-//   Fnd_Tlbr_Divider_Add 
-//   Fnd_Tlbr_Button_Add ("BttnName";"Preferences";"Fnd_Bttn_Settings";"Fnd_Pref_Display")
-
-//Fnd_Tlbr_Button_Add("prefButton"; "Preferences"; "Fnd_Bttn_Settings"; "Fnd_Pref_Display(\"Preferences\")")
-
-//   EXAMPLE CODE:
-
 Fnd_Out_Active(True)
 
 Fnd_Out_Default("allowPublish"; True)
@@ -79,7 +62,7 @@ Case of
 			fo_style; Italic; \
 			fo_title; "Contact Reversed"))
 		
-		Fnd_IO_AddMultipleRecords(True)  // Add new records until Cancel is clicked.
+		//Fnd_IO_AddMultipleRecords(True)  // Add new records until Cancel is clicked.
 		
 	: (Fnd_Gen_CurrentTable=(->[Products]))
 		Fnd_Out_AllowCustomColumns(True)
@@ -90,7 +73,7 @@ Case of
 		Fnd_Out_AddField("ProductNumber"; 0; "Prod. No")
 		Fnd_Out_AddField("ProductName"; 0; "Product Name")
 		Fnd_Out_AddField("Description"; 0; "Description")
-		Fnd_Out_AddField("ListPrice"; 0; ""; Align default; <>Gen_MoneyFormat_t)
+		//Fnd_Out_AddField("ListPrice"; 0; ""; Align default; <>Gen_MoneyFormat_t)
 		
 		Fnd_Out_AddField(New object(\
 			fo_field; "ListPrice"; \
@@ -98,9 +81,9 @@ Case of
 			fo_style; Italic+Underline; \
 			fo_title; "List Price"))
 		
-	: (Fnd_Gen_CurrentTable=(->[LineItems]))
-		Fnd_Out_AddField("invoice.contact.reversedFullName()"; 0; "Contact")
-		Fnd_Out_AddField("product.ProductNumber"; 0; "Prod. No")
+		//: (Fnd_Gen_CurrentTable=(->[LineItems]))
+		//Fnd_Out_AddField("invoice.contact.reversedFullName()"; 0; "Contact")
+		//Fnd_Out_AddField("product.ProductNumber"; 0; "Prod. No")
 		
 		
 End case 

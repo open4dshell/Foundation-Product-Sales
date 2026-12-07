@@ -1,4 +1,4 @@
-//%attributes = {"shared":true,"folder":"Project_Methods","lang":"en"}
+//%attributes = {"shared":true}
 // aaa_Test
 // Created by Wayne Stewart on 2026-08-14
 //  Method is an autostart type
