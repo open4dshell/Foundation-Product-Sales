@@ -10,18 +10,25 @@ after you agreed. They are read by the Foundation forms that were copied into
 this database's Forms folder. Each form names its pictures as
 /RESOURCES/Foundation/<file>.
 
-Picture                           Form that uses it     Variants present
-Fnd_Tlbr_HideThis.png             Fnd_Tlbr_Toolbar
-Fnd_Tlbr_Info_Mac.png             Fnd_Tlbr_Toolbar
-Fnd_Tlbr_Info_Win.png             Fnd_Tlbr_Toolbar
-Fnd_Tlbr_Tlbr_MacLarge.png        Fnd_Tlbr_Toolbar
-Fnd_Tlbr_Tlbr_MacSmall.png        Fnd_Tlbr_Toolbar
-Fnd_Tlbr_Tlbr_WinLarge.png        Fnd_Tlbr_Toolbar
-Fnd_Tlbr_Tlbr_WinSmall.png        Fnd_Tlbr_Toolbar
-Fnd_IO_FirstRec.png               Fnd_IO_InputForm      @2x _dark @2x_dark
-Fnd_IO_LastRec.png                Fnd_IO_InputForm      @2x _dark @2x_dark
-Fnd_IO_NextRec.png                Fnd_IO_InputForm      @2x _dark @2x_dark
-Fnd_IO_PrevRec.png                Fnd_IO_InputForm      @2x _dark @2x_dark
+Picture                           Form that uses it        Variants present
+Fnd_Tlbr_HideThis.png             Fnd_Tlbr_ToolbarClassic
+Fnd_Tlbr_Info_Mac.png             Fnd_Tlbr_ToolbarClassic
+Fnd_Tlbr_Info_Win.png             Fnd_Tlbr_ToolbarClassic
+Fnd_Tlbr_Tlbr_MacLarge.png        Fnd_Tlbr_ToolbarClassic
+Fnd_Tlbr_Tlbr_MacSmall.png        Fnd_Tlbr_ToolbarClassic
+Fnd_Tlbr_Tlbr_WinLarge.png        Fnd_Tlbr_ToolbarClassic
+Fnd_Tlbr_Tlbr_WinSmall.png        Fnd_Tlbr_ToolbarClassic
+Toolbar/Fnd_Tlbr_Highlight.png    Fnd_Tlbr_ToolbarModern   @2x _dark @2x_dark
+Toolbar/Fnd_Tlbr_Line_Info.png    Fnd_Tlbr_ToolbarModern   @2x _dark @2x_dark
+Toolbar/Fnd_Tlbr_Line_Large.png   Fnd_Tlbr_ToolbarModern   @2x _dark @2x_dark
+Toolbar/Fnd_Tlbr_Line_Small.png   Fnd_Tlbr_ToolbarModern   @2x _dark @2x_dark
+Toolbar/Fnd_Tlbr_Tint_Auto.png    Fnd_Tlbr_ToolbarModern   @2x _dark @2x_dark
+Toolbar/Fnd_Tlbr_Tint_Darker.png  Fnd_Tlbr_ToolbarModern   @2x _dark @2x_dark
+Toolbar/Fnd_Tlbr_Tint_Lighter.png Fnd_Tlbr_ToolbarModern   @2x _dark @2x_dark
+Fnd_IO_FirstRec.png               Fnd_IO_InputForm         @2x _dark @2x_dark
+Fnd_IO_LastRec.png                Fnd_IO_InputForm         @2x _dark @2x_dark
+Fnd_IO_NextRec.png                Fnd_IO_InputForm         @2x _dark @2x_dark
+Fnd_IO_PrevRec.png                Fnd_IO_InputForm         @2x _dark @2x_dark
 
 The @2x files are for high-resolution displays and the _dark files for the dark
 colour scheme. 4D picks them automatically from the plain name.

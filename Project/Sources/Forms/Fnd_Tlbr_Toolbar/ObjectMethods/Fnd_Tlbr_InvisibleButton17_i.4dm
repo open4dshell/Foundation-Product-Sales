@@ -1,10 +1,7 @@
 // ----------------------------------------------------
 // Object Method: Fnd_Tlbr_InvisibleButton17_i
-
-// Created by Dave Batton on Nov 7, 2005
 // ----------------------------------------------------
-C_TEXT($ButtonName_t)
 
-$ButtonName_t:=OBJECT Get name(Object current)
-$ButtonName_t:=Replace string($ButtonName_t; "Fnd_Tlbr_InvisibleButton"; "Fnd_Tlbr_PictureButton")
-Fnd_Host_Tlbr_ButtonClck(Get pointer($ButtonName_t))
+var $button_ptr : Pointer  // Stays nil: Fnd_Tlbr_Button_OnClicked works from the name
+
+Fnd_Tlbr_Button_OnClicked($button_ptr; Replace string(OBJECT Get name(Object current); "InvisibleButton"; "PictureButton"))

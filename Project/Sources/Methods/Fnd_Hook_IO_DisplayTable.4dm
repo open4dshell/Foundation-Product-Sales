@@ -62,8 +62,6 @@ Case of
 			fo_style; Italic; \
 			fo_title; "Contact Reversed"))
 		
-		//Fnd_IO_AddMultipleRecords(True)  // Add new records until Cancel is clicked.
-		
 	: (Fnd_Gen_CurrentTable=(->[Products]))
 		Fnd_Out_AllowCustomColumns(True)
 		Fnd_IO_ToolbarIconGroup("Card")
@@ -73,7 +71,7 @@ Case of
 		Fnd_Out_AddField("ProductNumber"; 0; "Prod. No")
 		Fnd_Out_AddField("ProductName"; 0; "Product Name")
 		Fnd_Out_AddField("Description"; 0; "Description")
-		//Fnd_Out_AddField("ListPrice"; 0; ""; Align default; <>Gen_MoneyFormat_t)
+		Fnd_Out_AddField("ListPrice"; 0; ""; Align default; <>Gen_MoneyFormat_t)
 		
 		Fnd_Out_AddField(New object(\
 			fo_field; "ListPrice"; \
@@ -81,11 +79,7 @@ Case of
 			fo_style; Italic+Underline; \
 			fo_title; "List Price"))
 		
-		//: (Fnd_Gen_CurrentTable=(->[LineItems]))
-		//Fnd_Out_AddField("invoice.contact.reversedFullName()"; 0; "Contact")
-		//Fnd_Out_AddField("product.ProductNumber"; 0; "Prod. No")
-		
-		
 End case 
+
 
 //MARK:- End of your code

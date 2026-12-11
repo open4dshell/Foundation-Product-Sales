@@ -17,45 +17,115 @@
 		null,
 		{
 			"objects": {
-				"Text": {
-					"type": "text",
-					"top": 59,
-					"left": 107,
-					"width": 320,
-					"height": 14,
-					"visibility": "hidden",
-					"stroke": "#EE0000",
-					"class": "SmallLabel",
-					"text": "On Load is in the Fnd_Tlbr_PictureButton1_i button."
-				},
-				"Fnd_Tlbr_Tlbr_WinLarge": {
+				"Fnd_Tlbr_Tint_Auto": {
 					"type": "picture",
 					"top": 0,
 					"left": 0,
-					"width": 60,
+					"width": 100,
 					"height": 56,
 					"sizingX": "grow",
 					"pictureFormat": "scaled",
-					"picture": "/RESOURCES/Foundation/Fnd_Tlbr_Tlbr_WinLarge.png"
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Tint_Auto.png"
 				},
-				"Fnd_Tlbr_PrefHighlight": {
-					"type": "rectangle",
+				"Fnd_Tlbr_InfoTint_Auto": {
+					"type": "picture",
+					"top": 56,
+					"left": 0,
+					"width": 100,
+					"height": 20,
+					"sizingX": "grow",
+					"pictureFormat": "scaled",
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Tint_Auto.png"
+				},
+				"Fnd_Tlbr_Tint_Lighter": {
+					"type": "picture",
 					"top": 0,
-					"left": 153,
-					"width": 58,
-					"height": 57,
-					"fill": "#C5C8CD",
-					"stroke": "#A3A3A3"
+					"left": 0,
+					"width": 100,
+					"height": 56,
+					"sizingX": "grow",
+					"pictureFormat": "scaled",
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Tint_Lighter.png"
+				},
+				"Fnd_Tlbr_InfoTint_Lighter": {
+					"type": "picture",
+					"top": 56,
+					"left": 0,
+					"width": 100,
+					"height": 20,
+					"sizingX": "grow",
+					"pictureFormat": "scaled",
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Tint_Lighter.png"
+				},
+				"Fnd_Tlbr_Tint_Darker": {
+					"type": "picture",
+					"top": 0,
+					"left": 0,
+					"width": 100,
+					"height": 56,
+					"sizingX": "grow",
+					"pictureFormat": "scaled",
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Tint_Darker.png"
+				},
+				"Fnd_Tlbr_InfoTint_Darker": {
+					"type": "picture",
+					"top": 56,
+					"left": 0,
+					"width": 100,
+					"height": 20,
+					"sizingX": "grow",
+					"pictureFormat": "scaled",
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Tint_Darker.png"
+				},
+				"Fnd_Tlbr_Tlbr_MacLarge": {
+					"type": "picture",
+					"top": 0,
+					"left": 0,
+					"width": 100,
+					"height": 56,
+					"sizingX": "grow",
+					"pictureFormat": "scaled",
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Line_Large.png"
+				},
+				"Fnd_Tlbr_Tlbr_MacSmall": {
+					"type": "picture",
+					"top": 0,
+					"left": 0,
+					"width": 100,
+					"height": 31,
+					"sizingX": "grow",
+					"pictureFormat": "scaled",
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Line_Small.png"
 				},
 				"Fnd_Tlbr_Info_Mac": {
 					"type": "picture",
 					"top": 56,
 					"left": 0,
-					"width": 80,
+					"width": 100,
 					"height": 20,
 					"sizingX": "grow",
 					"pictureFormat": "scaled",
-					"picture": "/RESOURCES/Foundation/Fnd_Tlbr_Info_Mac.png"
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Line_Info.png"
+				},
+				"Fnd_Tlbr_Tlbr_WinLarge": {
+					"type": "picture",
+					"top": 0,
+					"left": 0,
+					"width": 100,
+					"height": 56,
+					"sizingX": "grow",
+					"pictureFormat": "scaled",
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Line_Large.png"
+				},
+				"Fnd_Tlbr_Tlbr_WinSmall": {
+					"type": "picture",
+					"top": 0,
+					"left": 0,
+					"width": 100,
+					"height": 31,
+					"sizingX": "grow",
+					"pictureFormat": "scaled",
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Line_Small.png"
 				},
 				"Fnd_Tlbr_Info_Win": {
 					"type": "picture",
@@ -65,358 +135,547 @@
 					"height": 20,
 					"sizingX": "grow",
 					"pictureFormat": "scaled",
-					"picture": "/RESOURCES/Foundation/Fnd_Tlbr_Info_Win.png"
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Line_Info.png"
 				},
-				"Fnd_Tlbr_Tlbr_MacLarge": {
+				"Fnd_Tlbr_PrefHighlight": {
 					"type": "picture",
 					"top": 0,
-					"left": 0,
-					"width": 50,
-					"height": 56,
-					"sizingX": "grow",
+					"left": 153,
+					"width": 58,
+					"height": 50,
 					"pictureFormat": "scaled",
-					"picture": "/RESOURCES/Foundation/Fnd_Tlbr_Tlbr_MacLarge.png"
+					"picture": "/RESOURCES/Foundation/Toolbar/Fnd_Tlbr_Highlight.png"
 				},
-				"Fnd_Tlbr_Tlbr_MacSmall": {
-					"type": "picture",
-					"top": 0,
-					"left": 0,
-					"width": 70,
-					"height": 31,
-					"sizingX": "grow",
-					"pictureFormat": "scaled",
-					"picture": "/RESOURCES/Foundation/Fnd_Tlbr_Tlbr_MacSmall.png"
+				"Fnd_Tlbr_Divider1": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
 				},
-				"Fnd_Tlbr_Tlbr_WinSmall": {
-					"type": "picture",
-					"top": 0,
-					"left": 0,
-					"width": 80,
-					"height": 31,
-					"sizingX": "grow",
-					"pictureFormat": "scaled",
-					"picture": "/RESOURCES/Foundation/Fnd_Tlbr_Tlbr_WinSmall.png"
+				"Fnd_Tlbr_Divider2": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider3": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider4": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider5": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider6": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider7": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider8": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider9": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider10": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider11": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider12": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider13": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider14": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider15": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider16": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider17": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider18": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider19": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_Divider20": {
+					"type": "line",
+					"top": 10,
+					"left": 100,
+					"width": 0,
+					"height": 36,
+					"stroke": "#8E8E93"
+				},
+				"Fnd_Tlbr_TextSize": {
+					"type": "text",
+					"text": "Aa",
+					"top": 60,
+					"left": 300,
+					"width": 60,
+					"height": 14,
+					"visibility": "hidden",
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton1_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton1_i.4dm",
 					"events": [
-						"onLoad",
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton2_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton2_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton3_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton3_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton4_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton4_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton5_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton5_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton6_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton6_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton7_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton7_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton8_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton8_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton9_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton9_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton10_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton10_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton11_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton11_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton12_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton12_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton13_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton13_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton14_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton14_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton15_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton15_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton16_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton16_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton17_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton17_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton18_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton18_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton19_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton19_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_PictureButton20_i": {
-					"type": "pictureButton",
+					"type": "button",
+					"style": "custom",
+					"text": "",
 					"top": 51,
 					"left": 27,
 					"width": 12,
 					"height": 12,
-					"rowCount": 4,
-					"picture": "var:0",
-					"switchWhenRollover": true,
-					"switchBackWhenReleased": true,
-					"useLastFrameAsDisabled": true,
+					"textPlacement": "bottom",
+					"iconFrames": 4,
+					"focusable": false,
 					"method": "ObjectMethods/Fnd_Tlbr_PictureButton20_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_InvisibleButton1_i": {
 					"type": "button",
@@ -657,15 +916,6 @@
 					"events": [
 						"onClick"
 					]
-				},
-				"Text1": {
-					"type": "text",
-					"top": 8,
-					"left": 9,
-					"width": 52,
-					"height": 33,
-					"visibility": "hidden",
-					"text": "Picture Buttons:"
 				},
 				"Text2": {
 					"type": "text",
@@ -1350,14 +1600,14 @@
 					"sizingX": "grow",
 					"dataSource": "",
 					"dataSourceTypeHint": "text",
-					"class": "SmallLabel",
 					"textAlign": "center",
 					"focusable": false,
-					"stroke": "#000000",
 					"fill": "transparent",
 					"borderStyle": "none",
 					"enterable": false,
-					"contextMenu": "none"
+					"contextMenu": "none",
+					"fontFamily": "System Font",
+					"fontSize": 11
 				},
 				"Fnd_Tlbr_HideThis": {
 					"type": "picture",
@@ -1425,124 +1675,6 @@
 			}
 		}
 	],
-	"editor": {
-		"activeView": "Decoration",
-		"defaultView": "Decoration",
-		"views": {
-			"Decoration": {},
-			"Picture Buttons": {
-				"objects": [
-					"Fnd_Tlbr_PictureButton1_i",
-					"Fnd_Tlbr_PictureButton2_i",
-					"Fnd_Tlbr_PictureButton3_i",
-					"Fnd_Tlbr_PictureButton4_i",
-					"Fnd_Tlbr_PictureButton5_i",
-					"Fnd_Tlbr_PictureButton6_i",
-					"Fnd_Tlbr_PictureButton7_i",
-					"Fnd_Tlbr_PictureButton8_i",
-					"Fnd_Tlbr_PictureButton9_i",
-					"Fnd_Tlbr_PictureButton10_i",
-					"Fnd_Tlbr_PictureButton11_i",
-					"Fnd_Tlbr_PictureButton12_i",
-					"Fnd_Tlbr_PictureButton13_i",
-					"Fnd_Tlbr_PictureButton14_i",
-					"Fnd_Tlbr_PictureButton15_i",
-					"Fnd_Tlbr_PictureButton16_i",
-					"Fnd_Tlbr_PictureButton17_i",
-					"Fnd_Tlbr_PictureButton18_i",
-					"Fnd_Tlbr_PictureButton19_i",
-					"Fnd_Tlbr_PictureButton20_i",
-					"Text1"
-				]
-			},
-			"Invisible Buttons": {
-				"objects": [
-					"Fnd_Tlbr_InvisibleButton1_i",
-					"Fnd_Tlbr_InvisibleButton2_i",
-					"Fnd_Tlbr_InvisibleButton3_i",
-					"Fnd_Tlbr_InvisibleButton4_i",
-					"Fnd_Tlbr_InvisibleButton5_i",
-					"Fnd_Tlbr_InvisibleButton6_i",
-					"Fnd_Tlbr_InvisibleButton7_i",
-					"Fnd_Tlbr_InvisibleButton8_i",
-					"Fnd_Tlbr_InvisibleButton9_i",
-					"Fnd_Tlbr_InvisibleButton10_i",
-					"Fnd_Tlbr_InvisibleButton11_i",
-					"Fnd_Tlbr_InvisibleButton12_i",
-					"Fnd_Tlbr_InvisibleButton13_i",
-					"Fnd_Tlbr_InvisibleButton14_i",
-					"Fnd_Tlbr_InvisibleButton15_i",
-					"Fnd_Tlbr_InvisibleButton16_i",
-					"Fnd_Tlbr_InvisibleButton17_i",
-					"Fnd_Tlbr_InvisibleButton18_i",
-					"Fnd_Tlbr_InvisibleButton19_i",
-					"Fnd_Tlbr_InvisibleButton20_i",
-					"Text2"
-				]
-			},
-			"Shortcut Buttons": {
-				"objects": [
-					"Text3",
-					"Fnd_Tlbr_Shortcut_A",
-					"Fnd_Tlbr_Shortcut_B",
-					"Fnd_Tlbr_Shortcut_C",
-					"Fnd_Tlbr_Shortcut_D",
-					"Fnd_Tlbr_Shortcut_E",
-					"Fnd_Tlbr_Shortcut_F",
-					"Fnd_Tlbr_Shortcut_G",
-					"Fnd_Tlbr_Shortcut_H",
-					"Fnd_Tlbr_Shortcut_I",
-					"Fnd_Tlbr_Shortcut_J",
-					"Fnd_Tlbr_Shortcut_K",
-					"Fnd_Tlbr_Shortcut_L",
-					"Fnd_Tlbr_Shortcut_M",
-					"Fnd_Tlbr_Shortcut_N",
-					"Fnd_Tlbr_Shortcut_O",
-					"Fnd_Tlbr_Shortcut_P",
-					"Fnd_Tlbr_Shortcut_Q",
-					"Fnd_Tlbr_Shortcut_R",
-					"Fnd_Tlbr_Shortcut_S",
-					"Fnd_Tlbr_Shortcut_T",
-					"Fnd_Tlbr_Shortcut_U",
-					"Fnd_Tlbr_Shortcut_V",
-					"Fnd_Tlbr_Shortcut_W",
-					"Fnd_Tlbr_Shortcut_Y",
-					"Fnd_Tlbr_Shortcut_Z",
-					"Fnd_Tlbr_Shortcut_1",
-					"Fnd_Tlbr_Shortcut_2",
-					"Fnd_Tlbr_Shortcut_3",
-					"Fnd_Tlbr_Shortcut_4",
-					"Fnd_Tlbr_Shortcut_5",
-					"Fnd_Tlbr_Shortcut_6",
-					"Fnd_Tlbr_Shortcut_7",
-					"Fnd_Tlbr_Shortcut_8",
-					"Fnd_Tlbr_Shortcut_9",
-					"Fnd_Tlbr_Shortcut_0",
-					"Fnd_Tlbr_Shortcut_Period",
-					"Fnd_Tlbr_Shortcut_Enter",
-					"Fnd_Tlbr_Shortcut_Backspace",
-					"Fnd_Tlbr_Shortcut_Del",
-					"Fnd_Tlbr_Shortcut_Up",
-					"Fnd_Tlbr_Shortcut_Down",
-					"Fnd_Tlbr_Shortcut_Left",
-					"Fnd_Tlbr_Shortcut_Right",
-					"Fnd_Tlbr_Shortcut_Esc",
-					"Fnd_Tlbr_Shortcut_X"
-				]
-			},
-			"Offscreen Buttons": {
-				"objects": [
-					"Fnd_Tlbr_OffscreenButton1_i",
-					"Fnd_Tlbr_OffscreenButton2_i",
-					"Text4"
-				]
-			},
-			"View 6": {},
-			"View 7": {},
-			"View 8": {},
-			"View 9": {}
-		}
-	},
 	"geometryStamp": 4,
 	"$4d": {
 		"version": "1",

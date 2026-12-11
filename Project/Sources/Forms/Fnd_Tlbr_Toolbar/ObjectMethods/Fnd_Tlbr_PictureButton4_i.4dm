@@ -2,4 +2,6 @@
 // Object Method: Fnd_Tlbr_PictureButton4_i
 // ----------------------------------------------------
 
-Fnd_Host_Tlbr_ButtonClck(Get pointer(OBJECT Get name(Object current)))
+var $button_ptr : Pointer  // Stays nil: Fnd_Tlbr_Button_OnClicked works from the name
+
+Fnd_Tlbr_Button_OnClicked($button_ptr; OBJECT Get name(Object current))

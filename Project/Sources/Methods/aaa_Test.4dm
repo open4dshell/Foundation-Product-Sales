@@ -7,7 +7,8 @@
 //#DECLARE($mode_t : Text)
 
 var $ProcessID_i; $StackSize_i; $WindowID_i; $i_i; $last_i : Integer
-var $w_i; $h_i : Integer
+var $w_i; $h_i; $colour_i; $button_i; $strip_i : Integer
+var $colours_c; $buttons_c; $strips_c : Collection
 var $Form_t; $DesiredProcessName_t; $t; $text_t; $mode_t : Text
 
 // ----------------------------------------------------
@@ -22,7 +23,10 @@ Case of
 		RELOAD PROJECT
 		DELAY PROCESS(Current process; 30)
 		
-		Fnd_Dev_HookReview()
+		Fnd_Shell_Installer()
+		
+		
+		
 		
 	Else 
 		// This version allows for any number of processes

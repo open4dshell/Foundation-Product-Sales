@@ -319,7 +319,7 @@
 				},
 				"Fnd_Tlbr_PictureButton1_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -337,7 +337,7 @@
 				},
 				"Fnd_Tlbr_PictureButton2_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -355,7 +355,7 @@
 				},
 				"Fnd_Tlbr_PictureButton3_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -373,7 +373,7 @@
 				},
 				"Fnd_Tlbr_PictureButton4_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -391,7 +391,7 @@
 				},
 				"Fnd_Tlbr_PictureButton5_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -409,7 +409,7 @@
 				},
 				"Fnd_Tlbr_PictureButton6_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -427,7 +427,7 @@
 				},
 				"Fnd_Tlbr_PictureButton7_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -445,7 +445,7 @@
 				},
 				"Fnd_Tlbr_PictureButton8_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -463,7 +463,7 @@
 				},
 				"Fnd_Tlbr_PictureButton9_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -481,7 +481,7 @@
 				},
 				"Fnd_Tlbr_PictureButton10_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -499,7 +499,7 @@
 				},
 				"Fnd_Tlbr_PictureButton11_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -517,7 +517,7 @@
 				},
 				"Fnd_Tlbr_PictureButton12_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -535,7 +535,7 @@
 				},
 				"Fnd_Tlbr_PictureButton13_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -553,7 +553,7 @@
 				},
 				"Fnd_Tlbr_PictureButton14_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -571,7 +571,7 @@
 				},
 				"Fnd_Tlbr_PictureButton15_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -589,7 +589,7 @@
 				},
 				"Fnd_Tlbr_PictureButton16_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -607,7 +607,7 @@
 				},
 				"Fnd_Tlbr_PictureButton17_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -625,7 +625,7 @@
 				},
 				"Fnd_Tlbr_PictureButton18_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -643,7 +643,7 @@
 				},
 				"Fnd_Tlbr_PictureButton19_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
@@ -661,7 +661,7 @@
 				},
 				"Fnd_Tlbr_PictureButton20_i": {
 					"type": "button",
-					"style": "toolbar",
+					"style": "custom",
 					"text": "",
 					"top": 51,
 					"left": 27,
