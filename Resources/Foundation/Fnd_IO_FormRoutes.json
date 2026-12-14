@@ -18,11 +18,14 @@
 		"7/out": "dialog",
 		"7/selectproduct": "dialog",
 		"8/input": "dialog",
+		"0/bbb_delete_tlbrproto": "dialog",
 		"0/fnd_io_inputform": "dialog",
 		"0/fnd_io_inputtemplate": "dialog",
 		"0/fnd_io_outputtemplate": "dialog",
 		"0/fnd_out": "dialog",
 		"0/fnd_tlbr_toolbar": "dialog",
+		"0/fnd_tlbr_toolbarclassic": "dialog",
+		"0/fnd_tlbr_toolbarmodern": "dialog",
 		"0/fps": "dialog",
 		"0/preferences": "dialog"
 	},
@@ -138,6 +141,12 @@
 		{
 			"table": 0,
 			"tableName": "",
+			"form": "bbb_DELETE_TlbrProto",
+			"route": "dialog"
+		},
+		{
+			"table": 0,
+			"tableName": "",
 			"form": "Fnd_IO_InputForm",
 			"route": "dialog"
 		},
@@ -163,6 +172,18 @@
 			"table": 0,
 			"tableName": "",
 			"form": "Fnd_Tlbr_Toolbar",
+			"route": "dialog"
+		},
+		{
+			"table": 0,
+			"tableName": "",
+			"form": "Fnd_Tlbr_ToolbarClassic",
+			"route": "dialog"
+		},
+		{
+			"table": 0,
+			"tableName": "",
+			"form": "Fnd_Tlbr_ToolbarModern",
 			"route": "dialog"
 		},
 		{

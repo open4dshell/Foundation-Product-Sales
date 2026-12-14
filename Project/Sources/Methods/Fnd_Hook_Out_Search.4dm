@@ -6,7 +6,7 @@
 //   declared by Fnd_Hook_Out_SearchFields are searched.
 
 // Return an entity selection to display it, or Null to let Foundation search the declared fields.
-//   The search covers the whole table; empty text never reaches this method. Fnd_Out_SearchDate reads
+//   The search covers the whole table. Empty text (a cleared box) arrives too: return Null to show every record. Fnd_Out_SearchDate reads
 //   the text as a date, returning !00-00-00! when it is not one.
 
 // Access: Shared
@@ -18,7 +18,7 @@
 // Returns:
 //   $result_o : Object : An entity selection, or Null to use the declared fields
 
-// Created by Foundation on 2026-12-01.
+// Created by Foundation on 2026-12-14.
 //   Foundation calls this hook. Put your code between the markers; the rest may be updated.
 //   Keep it shared: Foundation calls it from the component.
 // ----------------------------------------------------
@@ -42,7 +42,9 @@
 $result_o:=Null  // Null = search the declared fields.
 
 //MARK:- Your code
+//▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
 
 
 
+//▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
 //MARK:- End of your code

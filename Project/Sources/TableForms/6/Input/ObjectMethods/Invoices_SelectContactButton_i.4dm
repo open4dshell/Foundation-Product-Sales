@@ -4,17 +4,22 @@
 
 
 // Created by 4D, Inc. on May 2, 2003
+// Wayne Stewart (Claude), 2026-12-14 - Chooses the contact with Fnd_Slct_Record
 
 // ----------------------------------------------------
 
+var $record_i : Integer
 
-C_LONGINT($contactID)
+READ ONLY([Contacts])
+ALL RECORDS([Contacts])
+ORDER BY([Contacts]; [Contacts]LastName; >; [Contacts]FirstName; >)
 
-Case of 
-	: (Form event code=On Clicked)
-		$contactID:=Invoices_SelectContact
-		If (OK=1)
-			[Invoices]Contact_ID:=$contactID
-			Invoices_UpdateContactInfo
-		End if 
-End case 
+Fnd_Slct_SetFields(->[Contacts]; ->[Contacts]LastName; ->[Contacts]FirstName; ->[Contacts]Company; ->[Contacts]City)
+Fnd_Slct_SetFormText("Select a contact for this invoice.")
+$record_i:=No current record  // So a call that fails assigns nothing
+$record_i:=Fnd_Slct_Record(->[Contacts]; "Current"; True)
+
+If ($record_i>=0)  // The chosen contact is now the current [Contacts] record
+	[Invoices]Contact_ID:=[Contacts]Contact_ID
+	Invoices_UpdateContactInfo
+End if
