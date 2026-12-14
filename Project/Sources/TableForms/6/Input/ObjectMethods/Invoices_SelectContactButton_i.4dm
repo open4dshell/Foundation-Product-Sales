@@ -22,4 +22,4 @@ $record_i:=Fnd_Slct_Record(->[Contacts]; "Current"; True)
 If ($record_i>=0)  // The chosen contact is now the current [Contacts] record
 	[Invoices]Contact_ID:=[Contacts]Contact_ID
 	Invoices_UpdateContactInfo
-End if
+End if 
