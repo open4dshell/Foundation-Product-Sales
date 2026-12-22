@@ -23,9 +23,12 @@ Case of
 		RELOAD PROJECT
 		DELAY PROCESS(Current process; 30)
 		
-		Fnd_Shell_Installer()
+		var $window_i : Integer
 		
-		
+		ALL RECORDS([Contacts])
+		$window_i:=Open form window([Contacts]; "Input")
+		DIALOG([Contacts]; "Input")
+		CLOSE WINDOW
 		
 		
 	Else 

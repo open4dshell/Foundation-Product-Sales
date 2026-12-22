@@ -14,6 +14,7 @@ READ ONLY([Contacts])
 ALL RECORDS([Contacts])
 ORDER BY([Contacts]; [Contacts]LastName; >; [Contacts]FirstName; >)
 
+Fnd_Slct_Icon(Get 4D folder(Current resources folder)+"Foundation"+Folder separator+"logo.png")
 Fnd_Slct_SetFields(->[Contacts]; ->[Contacts]LastName; ->[Contacts]FirstName; ->[Contacts]Company; ->[Contacts]City)
 Fnd_Slct_SetFormText("Select a contact for this invoice.")
 $record_i:=No current record  // So a call that fails assigns nothing
