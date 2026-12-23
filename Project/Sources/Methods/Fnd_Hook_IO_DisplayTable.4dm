@@ -71,12 +71,12 @@ Case of
 		Fnd_Out_AddField("ProductNumber"; 0; "Prod. No")
 		Fnd_Out_AddField("ProductName"; 0; "Product Name")
 		Fnd_Out_AddField("Description"; 0; "Description")
-		Fnd_Out_AddField("ListPrice"; 0; ""; Align default; <>Gen_MoneyFormat_t)
 		
 		Fnd_Out_AddField(New object(\
 			fo_field; "ListPrice"; \
 			fo_type; Is real; \
 			fo_style; Italic+Underline; \
+			fo_format; <>Gen_MoneyFormat_t; \
 			fo_title; "List Price"))
 		
 End case 

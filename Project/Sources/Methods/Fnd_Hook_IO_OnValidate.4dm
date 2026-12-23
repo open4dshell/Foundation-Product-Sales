@@ -57,16 +57,17 @@ End if
 
 //MARK:- Your code
 
+// Input@ takes in Input_Modern as well
 Case of 
 	: ($table_ptr=(->[Contacts]))
 		Case of 
-			: ($formName_t="Input")
+			: ($formName_t="Input@")
 				<>Contacts_AddRecordNumber_i:=Record number([Contacts])  // The [Invoices].Input form will check this.
 				
 		End case 
 	: ($table_ptr=(->[Invoices]))
 		Case of 
-			: ($formName_t="Input")
+			: ($formName_t="Input@")
 				VALIDATE TRANSACTION
 		End case 
 End case 

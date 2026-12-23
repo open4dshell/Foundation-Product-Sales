@@ -1,0 +1,195 @@
+{
+	"inheritedForm": "Fnd_IO_InputForm",
+	"windowMinWidth": 400,
+	"windowMinHeight": 220,
+	"rightMargin": 35,
+	"bottomMargin": 60,
+	"markerHeader": 15,
+	"markerBody": 200,
+	"markerBreak": 220,
+	"markerFooter": 240,
+	"events": [
+		"onLoad",
+		"onOutsideCall",
+		"onActivate",
+		"onDataChange",
+		"onCloseBox",
+		"onResize"
+	],
+	"method": "method.4dm",
+	"pageFormat": {
+		"paperName": "US Letter",
+		"paperWidth": "612pt",
+		"paperHeight": "792pt"
+	},
+	"pages": [
+		null,
+		{
+			"objects": {
+				"Product Number": {
+					"type": "input",
+					"top": 21,
+					"left": 107,
+					"width": 154,
+					"height": 16,
+					"dataSource": "[Products:5]ProductNumber:2",
+					"class": "LargeField Fnd_ThemeField",
+					"textAlign": "left",
+					"contextMenu": "none",
+					"textFormat": {
+						"$ref": "/SOURCES/filters.json#/Products_ProductNumberFormat"
+					},
+					"entryFilter": "~\"A-Z;0-9; ;,;.;-\"",
+					"events": [
+						"onDataChange"
+					],
+					"sizingX": "grow"
+				},
+				"Product List Price": {
+					"type": "input",
+					"top": 21,
+					"left": 365,
+					"width": 137,
+					"height": 16,
+					"sizingX": "move",
+					"dataSource": "[Products:5]ListPrice:5",
+					"dataSourceTypeHint": "number",
+					"class": "LargeField Fnd_ThemeField",
+					"contextMenu": "none",
+					"entryFilter": {
+						"$ref": "/SOURCES/filters.json#/Demo_StringFilter"
+					},
+					"method": "ObjectMethods/Product List Price.4dm",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"Product Name": {
+					"type": "input",
+					"top": 51,
+					"left": 107,
+					"width": 395,
+					"height": 16,
+					"sizingX": "grow",
+					"dataSource": "[Products:5]ProductName:3",
+					"class": "LargeField Fnd_ThemeField",
+					"textAlign": "left",
+					"contextMenu": "none",
+					"entryFilter": {
+						"$ref": "/SOURCES/filters.json#/Demo_StringFilter"
+					},
+					"method": "ObjectMethods/Product Name.4dm",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"Product Description": {
+					"type": "input",
+					"top": 82,
+					"left": 107,
+					"width": 380,
+					"height": 161,
+					"sizingX": "grow",
+					"sizingY": "grow",
+					"dataSource": "[Products:5]Description:4",
+					"class": "LargeField Fnd_ThemeField",
+					"textAlign": "left",
+					"contextMenu": "none",
+					"scrollbarVertical": "visible",
+					"entryFilter": {
+						"$ref": "/SOURCES/filters.json#/Demo_TextFilter"
+					},
+					"method": "ObjectMethods/Product Description.4dm",
+					"events": [
+						"onDataChange"
+					],
+					"fontTheme": "normal"
+				},
+				"Products_NumberLabel_t": {
+					"type": "input",
+					"top": 21,
+					"left": 20,
+					"width": 78,
+					"height": 16,
+					"dataSource": "<>Products_NumberLabel_t",
+					"class": "LargeLabel",
+					"textAlign": "right",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none",
+					"sizingX": "fixed"
+				},
+				"Products_NameLabel_t": {
+					"type": "input",
+					"top": 51,
+					"left": 20,
+					"width": 78,
+					"height": 16,
+					"dataSource": "<>Products_NameLabel_t",
+					"class": "LargeLabel",
+					"textAlign": "right",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none",
+					"sizingX": "fixed"
+				},
+				"Products_DescriptionLabel_t": {
+					"type": "input",
+					"top": 82,
+					"left": 20,
+					"width": 78,
+					"height": 16,
+					"dataSource": "<>Products_DescriptionLabel_t",
+					"class": "LargeLabel",
+					"textAlign": "right",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none",
+					"sizingX": "fixed"
+				},
+				"Products_PriceLabel_t": {
+					"type": "input",
+					"top": 21,
+					"left": 272,
+					"width": 83,
+					"height": 16,
+					"sizingX": "move",
+					"dataSource": "<>Products_PriceLabel_t",
+					"class": "LargeLabel",
+					"textAlign": "right",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none"
+				}
+			}
+		}
+	],
+	"editor": {
+		"activeView": "View 1",
+		"defaultView": "View 1",
+		"views": {
+			"View 1": {},
+			"View 2": {},
+			"View 3": {},
+			"View 4": {},
+			"View 5": {},
+			"View 6": {},
+			"View 7": {},
+			"View 8": {},
+			"View 9": {}
+		}
+	},
+	"geometryStamp": 72,
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	}
+}

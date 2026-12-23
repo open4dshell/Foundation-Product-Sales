@@ -104,6 +104,7 @@
 			"Contacts_LoadRelatedInvoices",
 			"Contacts_UpdateAddressFields",
 			"Contacts_UpdateWindowTitle",
+			"Gen_ToggleModernForms",
 			"Invoices_GetContactInfo",
 			"Invoices_LoadRelatedLineItems",
 			"Invoices_SelectContact",

@@ -48,4 +48,14 @@ Case of
 		
 End case 
 
+// Comparison of the original forms and their converted copies: Gen_ToggleModernForms sets
+//   the preference. The title starts M: for the modern form, N: for the normal one.
+var $modern_b : Boolean
+
+If ((Fnd_Gen_CurrentTable=(->[CompanyInfo])) | (Fnd_Gen_CurrentTable=(->[Contacts])) | (Fnd_Gen_CurrentTable=(->[Invoices])) | (Fnd_Gen_CurrentTable=(->[Products])))
+	$modern_b:=Fnd_Pref_GetBoolean("Modern Forms"; False; Fnd_Pref_Local)
+	Fnd_IO_InputFormName(Choose($modern_b; "Input_Modern"; "Input"))
+	Fnd_Wnd_Title(Choose($modern_b; "M: "; "N: ")+Fnd_Wnd_Title)
+End if 
+
 //MARK:- End of your code

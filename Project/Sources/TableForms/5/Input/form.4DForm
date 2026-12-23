@@ -45,7 +45,7 @@
 					"events": [
 						"onDataChange"
 					],
-					"sizingX": "move"
+					"sizingX": "grow"
 				},
 				"Product List Price": {
 					"type": "input",
@@ -74,7 +74,7 @@
 					"left": 107,
 					"width": 395,
 					"height": 16,
-					"sizingX": "move",
+					"sizingX": "grow",
 					"dataSource": "[Products:5]ProductName:3",
 					"class": "LargeField",
 					"textAlign": "left",
@@ -127,7 +127,7 @@
 					"borderStyle": "none",
 					"enterable": false,
 					"contextMenu": "none",
-					"sizingX": "move"
+					"sizingX": "fixed"
 				},
 				"Products_NameLabel_t": {
 					"type": "input",
@@ -143,7 +143,7 @@
 					"borderStyle": "none",
 					"enterable": false,
 					"contextMenu": "none",
-					"sizingX": "move"
+					"sizingX": "fixed"
 				},
 				"Products_DescriptionLabel_t": {
 					"type": "input",
@@ -159,7 +159,7 @@
 					"borderStyle": "none",
 					"enterable": false,
 					"contextMenu": "none",
-					"sizingX": "move"
+					"sizingX": "fixed"
 				},
 				"Products_PriceLabel_t": {
 					"type": "input",
@@ -195,7 +195,7 @@
 			"View 9": {}
 		}
 	},
-	"geometryStamp": 66,
+	"geometryStamp": 72,
 	"$4d": {
 		"version": "1",
 		"kind": "form"

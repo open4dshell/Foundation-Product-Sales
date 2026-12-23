@@ -12,6 +12,8 @@ C_LONGINT($move_i; $move1_i; $move2_i; $move3_i)
 
 Case of 
 	: (Form event code=On Load)
+		SET DATABASE PARAMETER(Current process debug log recording; 2+4)
+		
 		Fnd_SqNo_SetRecordID
 		
 		// Align the fields.
@@ -74,6 +76,10 @@ Case of
 		
 		Contacts_UpdateAddressFields
 		Contacts_UpdateWindowTitle
+		
+		
+	: (Form event code=On Unload)
+		SET DATABASE PARAMETER(Current process debug log recording; 0)
 		
 		
 	: (Form event code=On Activate)
