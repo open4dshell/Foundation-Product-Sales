@@ -38,6 +38,7 @@
 var $table_ptr : Pointer
 var $formEvent_o : Object
 
+$table_ptr:=Current form table
 $formEvent_o:=FORM Event
 
 
