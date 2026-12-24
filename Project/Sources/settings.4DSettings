@@ -8,7 +8,7 @@
 			<mover always_display_dialog="2"/>
 		</general>
 		<interface>
-			<user can_change_password="false" color_scheme="dark" fluentUI="true" formula_editor_with_full_lists="true" print_progress="false" splash_screen="true"/>
+			<user can_change_password="false" color_scheme="inherited" fluentUI="true" formula_editor_with_full_lists="true" print_progress="false" splash_screen="true"/>
 			<misc/>
 			<shortcuts>
 				<add_subform key_code="47" shift="false"/>

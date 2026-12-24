@@ -10,8 +10,6 @@
 
 Case of 
 	: (Form event code=On Load)
-		SET DATABASE PARAMETER(Current process debug log recording; 2+4)
-		
 		Fnd_SqNo_SetRecordID
 		
 		// Labels: field titles, except for three.
@@ -43,10 +41,6 @@ Case of
 		Fnd_Incl_AddField(->[Invoices]InvoiceNumber; 60; Fnd_Loc_GetString("Loc_Invoices"; "NumberColumnLabel"); Align left; "000000")
 		Fnd_Incl_AddField(->[Invoices]InvoiceDate; 90; Fnd_Loc_GetString("Loc_Invoices"; "DateColumnLabel"))
 		Fnd_Incl_AddField(->[Invoices]Total; 120; Fnd_VS_FieldName(->[Invoices]Total); Align right; Gen_MoneyFormat)
-		
-		
-	: (Form event code=On Unload)
-		SET DATABASE PARAMETER(Current process debug log recording; 0)
 		
 		
 End case 
