@@ -48,17 +48,16 @@ Case of
 		
 End case 
 
-// Comparison of the original forms and their converted copies: Gen_ToggleModernForms sets
-//   the preference. The title starts M: for the modern form, N: for the normal one.
+// Input_Modern, made by Fnd_Dev_ConvertInputForm, is designed for Liquid Glass and Fluent UI,
+//   so 4D 21 R5 and later use it. Earlier versions use Input.
 var $modern_b : Boolean
 ARRAY TEXT($formNames_at; 0)
 
 If ((Fnd_Gen_CurrentTable=(->[CompanyInfo])) | (Fnd_Gen_CurrentTable=(->[Contacts])) | (Fnd_Gen_CurrentTable=(->[Invoices])) | (Fnd_Gen_CurrentTable=(->[Products])))
-	$modern_b:=Fnd_Pref_GetBoolean("Modern Forms"; False; Fnd_Pref_Local)
+	$modern_b:=(Substring(Application version; 1; 3)>="215")  // "2150" is 21 R5, "2200" is 22
 	FORM GET NAMES(Fnd_Gen_CurrentTable->; $formNames_at; "Input_Modern")
 	$modern_b:=$modern_b & (Size of array($formNames_at)>0)  // They may not have been made yet
 	Fnd_IO_InputFormName(Choose($modern_b; "Input_Modern"; "Input"))
-	Fnd_Wnd_Title(Choose($modern_b; "M: "; "N: ")+Fnd_Wnd_Title)
 End if 
 
 //MARK:- End of your code

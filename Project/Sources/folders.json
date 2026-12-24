@@ -108,7 +108,6 @@
 			"Gen_InitStorage",
 			"Gen_MoneyFormat",
 			"Gen_SetLabel",
-			"Gen_ToggleModernForms",
 			"Invoices_GetContactInfo",
 			"Invoices_LoadRelatedLineItems",
 			"Invoices_SelectContact",

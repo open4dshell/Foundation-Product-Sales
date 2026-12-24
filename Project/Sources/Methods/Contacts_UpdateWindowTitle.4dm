@@ -14,8 +14,7 @@
 
 var $title_t : Text
 
-// M: or N: shows which form is on trial, as in Fnd_Hook_IO_DisplayRecord
-$title_t:=Choose(Current form name="Input_Modern"; "M: "; "N: ")+"Contact: "+Contacts_FullName
+$title_t:="Contact: "+Contacts_FullName
 
 SET WINDOW TITLE($title_t; Current form window)
 Fnd_Menu_Window_Add

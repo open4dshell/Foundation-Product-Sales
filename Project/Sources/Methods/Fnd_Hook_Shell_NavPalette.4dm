@@ -42,8 +42,6 @@ Fnd_Nav_AddButtonMethod("Fnd_Pref_Editor"; "Prefs Explorer"; 0x00FF; 0x00FFFF00)
 
 Fnd_Nav_AddButtonMethod("aaa_Test"; "aaa_Test")
 
-Fnd_Nav_AddButtonMethod("Gen_ToggleModernForms"; Choose(Fnd_Pref_GetBoolean("Modern Forms"; False; Fnd_Pref_Local); "Modern Forms On"; "Modern Forms Off"); Foreground color; 0x00E2FFDF)
-
 //MARK:- End of your code
 
 Fnd_Nav_Display  // Display the Navigation Palette.
