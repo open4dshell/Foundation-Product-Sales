@@ -18,9 +18,9 @@
 // ----------------------------------------------------
 
 
-C_TEXT(<>Gen_Colon_t; <>Gen_MoneyFormat_t)
 
 If (False)  // Parameter declarations should never be run
 	C_VARIANT(DISABLE BUTTON; $1)
 	C_VARIANT(ENABLE BUTTON; $1)
-End if 
+	C_TEXT(Gen_MoneyFormat; $0)
+End if

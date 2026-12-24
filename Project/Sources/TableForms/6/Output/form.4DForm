@@ -68,14 +68,19 @@
 						"$ref": "/SOURCES/filters.json#/Invoices_InvoiceNumberFormat"
 					}
 				},
-				"S1_Text1": {
-					"type": "text",
+				"Invoices_NumberColumnLabel": {
+					"type": "input",
 					"top": 52,
 					"left": 3,
 					"width": 48,
 					"height": 13,
 					"class": "ColumnHeader",
-					"text": "<<>Invoices_NumberColumnLabel_t>"
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"NumberColumnLabel\")",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none"
 				},
 				"Picture1": {
 					"type": "picture",
@@ -98,14 +103,19 @@
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"S1_Text2": {
-					"type": "text",
+				"Invoices_DateColumnLabel": {
+					"type": "input",
 					"top": 52,
 					"left": 58,
 					"width": 63,
 					"height": 13,
 					"class": "ColumnHeader",
-					"text": "<<>Invoices_DateColumnLabel_t>"
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"DateColumnLabel\")",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none"
 				},
 				"Picture2": {
 					"type": "picture",
@@ -128,15 +138,20 @@
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"S1_Text3": {
-					"type": "text",
+				"Invoices_CustomerColumnLabel": {
+					"type": "input",
 					"top": 52,
 					"left": 128,
 					"width": 213,
 					"height": 13,
 					"sizingX": "grow",
 					"class": "ColumnHeader",
-					"text": "<<>Invoices_CustomerColumnLabel_t>"
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"CustomerColumnLabel\")",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none"
 				},
 				"Picture3": {
 					"type": "picture",

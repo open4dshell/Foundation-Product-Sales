@@ -35,7 +35,7 @@
 					"dataSource": "[Products:5]ProductNumber:2",
 					"class": "LargeField",
 					"textAlign": "left",
-					"fill": "#FFFFFF",
+					"fill": "automatic",
 					"borderStyle": "sunken",
 					"contextMenu": "none",
 					"textFormat": {
@@ -57,7 +57,7 @@
 					"dataSource": "[Products:5]ListPrice:5",
 					"dataSourceTypeHint": "number",
 					"class": "LargeField",
-					"fill": "#FFFFFF",
+					"fill": "automatic",
 					"borderStyle": "sunken",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -78,7 +78,7 @@
 					"dataSource": "[Products:5]ProductName:3",
 					"class": "LargeField",
 					"textAlign": "left",
-					"fill": "#FFFFFF",
+					"fill": "automatic",
 					"borderStyle": "sunken",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -100,7 +100,7 @@
 					"dataSource": "[Products:5]Description:4",
 					"class": "LargeField",
 					"textAlign": "left",
-					"fill": "#FFFFFF",
+					"fill": "automatic",
 					"borderStyle": "sunken",
 					"contextMenu": "none",
 					"scrollbarVertical": "visible",
@@ -113,69 +113,49 @@
 					],
 					"fontTheme": "normal"
 				},
-				"Products_NumberLabel_t": {
-					"type": "input",
+				"Products_NumberLabel": {
+					"type": "text",
 					"top": 21,
 					"left": 20,
 					"width": 78,
 					"height": 16,
-					"dataSource": "<>Products_NumberLabel_t",
 					"class": "LargeLabel",
 					"textAlign": "right",
-					"focusable": false,
-					"fill": "transparent",
-					"borderStyle": "none",
-					"enterable": false,
-					"contextMenu": "none",
-					"sizingX": "fixed"
+					"sizingX": "fixed",
+					"text": "Number:"
 				},
-				"Products_NameLabel_t": {
-					"type": "input",
+				"Products_NameLabel": {
+					"type": "text",
 					"top": 51,
 					"left": 20,
 					"width": 78,
 					"height": 16,
-					"dataSource": "<>Products_NameLabel_t",
 					"class": "LargeLabel",
 					"textAlign": "right",
-					"focusable": false,
-					"fill": "transparent",
-					"borderStyle": "none",
-					"enterable": false,
-					"contextMenu": "none",
-					"sizingX": "fixed"
+					"sizingX": "fixed",
+					"text": "Name:"
 				},
-				"Products_DescriptionLabel_t": {
-					"type": "input",
+				"Products_DescriptionLabel": {
+					"type": "text",
 					"top": 82,
 					"left": 20,
 					"width": 78,
 					"height": 16,
-					"dataSource": "<>Products_DescriptionLabel_t",
 					"class": "LargeLabel",
 					"textAlign": "right",
-					"focusable": false,
-					"fill": "transparent",
-					"borderStyle": "none",
-					"enterable": false,
-					"contextMenu": "none",
-					"sizingX": "fixed"
+					"sizingX": "fixed",
+					"text": "<?4>"
 				},
-				"Products_PriceLabel_t": {
-					"type": "input",
+				"Products_PriceLabel": {
+					"type": "text",
 					"top": 21,
 					"left": 272,
 					"width": 83,
 					"height": 16,
 					"sizingX": "move",
-					"dataSource": "<>Products_PriceLabel_t",
 					"class": "LargeLabel",
 					"textAlign": "right",
-					"focusable": false,
-					"fill": "transparent",
-					"borderStyle": "none",
-					"enterable": false,
-					"contextMenu": "none"
+					"text": "<?5>"
 				}
 			}
 		}

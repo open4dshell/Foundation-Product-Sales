@@ -18,7 +18,7 @@
 
 Case of 
 	: (Form event code=On Load)
-		OBJECT SET FORMAT([Invoices]Total; <>Gen_MoneyFormat_t)  // DB040829 - Added
+		OBJECT SET FORMAT([Invoices]Total; Gen_MoneyFormat)  // DB040829 - Added
 		
 		ORDER BY([Invoices]; [Invoices]InvoiceNumber; >)  // 4D030627 - Added
 		

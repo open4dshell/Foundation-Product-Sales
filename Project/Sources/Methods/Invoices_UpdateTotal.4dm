@@ -20,10 +20,12 @@
 // ----------------------------------------------------
 
 
-Invoices_LoadRelatedLineItems
+var $subtotal_r; $total_r : Real
 
-[Invoices]Subtotal:=Sum([LineItems]Extended)
+$subtotal_r:=Round(ds.LineItems.query("Invoice_ID = :1"; [Invoices]Invoice_ID).sum("Extended"); 2)
+$total_r:=$subtotal_r+[Invoices]Tax+[Invoices]Shipping
 
-UNLOAD RECORD([LineItems])
-
-[Invoices]Total:=[Invoices]Subtotal+[Invoices]Tax+[Invoices]Shipping
+If (([Invoices]Subtotal#$subtotal_r) | ([Invoices]Total#$total_r))  // Assigning the same value would still mark the invoice as changed
+	[Invoices]Subtotal:=$subtotal_r
+	[Invoices]Total:=$total_r
+End if 

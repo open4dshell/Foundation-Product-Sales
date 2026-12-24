@@ -26,6 +26,7 @@
 
 //MARK:- Your code
 
-
+// Table and field titles in the current language, from the VS_Table lists.
+Fnd_VS_UseNameLists
 
 //MARK:- End of your code

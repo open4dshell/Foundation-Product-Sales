@@ -286,130 +286,130 @@
 					"width": 194,
 					"strokeWidth": 0.1
 				},
-				"Invoices_DescriptionLabel_t": {
+				"Invoices_DescriptionLabel": {
 					"type": "input",
 					"top": 7,
 					"left": 108,
 					"width": 266,
 					"height": 12,
-					"dataSource": "<>Invoices_DescriptionLabel_t",
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"DescriptionLabel\")",
 					"class": "Invoice_Header",
 					"textAlign": "center",
 					"fill": "transparent",
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"Invoices_NumberColumnLabel_t": {
+				"Invoices_NumberColumnLabel": {
 					"type": "input",
 					"top": 7,
 					"left": 49,
 					"width": 57,
 					"height": 12,
-					"dataSource": "<>Invoices_NumberColumnLabel_t",
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"NumberColumnLabel\")",
 					"class": "Invoice_Header",
 					"textAlign": "center",
 					"fill": "transparent",
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"Invoices_QuantityLabel_t": {
+				"Invoices_QuantityLabel": {
 					"type": "input",
 					"top": 7,
 					"left": 1,
 					"width": 45,
 					"height": 12,
-					"dataSource": "<>Invoices_QuantityLabel_t",
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"QuantityLabel\")",
 					"class": "Invoice_Header",
 					"textAlign": "center",
 					"fill": "transparent",
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"Invoices_ListPriceLabel_t_DescC": {
+				"Invoices_ListPriceLabel": {
 					"type": "input",
 					"top": 7,
 					"left": 375,
 					"width": 59,
 					"height": 12,
-					"dataSource": "<>Invoices_ListPriceLabel_t",
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"ListPriceLabel\")",
 					"class": "Invoice_Header",
 					"textAlign": "center",
 					"fill": "transparent",
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"Invoices_SellPriceLabel_t": {
+				"Invoices_SellPriceLabel": {
 					"type": "input",
 					"top": 7,
 					"left": 435,
 					"width": 59,
 					"height": 12,
-					"dataSource": "<>Invoices_SellPriceLabel_t",
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"SellPriceLabel\")",
 					"class": "Invoice_Header",
 					"textAlign": "center",
 					"fill": "transparent",
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"Invoices_ExtendedPriceLabel_t": {
+				"Invoices_ExtendedPriceLabel": {
 					"type": "input",
 					"top": 7,
 					"left": 495,
 					"width": 72,
 					"height": 12,
-					"dataSource": "<>Invoices_ExtendedPriceLabel_t",
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"ExtendedPriceLabel\")",
 					"class": "Invoice_Header",
 					"textAlign": "center",
 					"fill": "transparent",
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"Invoices_SubtotalLabel_t": {
+				"Invoices_SubtotalLabel": {
 					"type": "input",
 					"top": 75,
 					"left": 375,
 					"width": 109,
 					"height": 12,
-					"dataSource": "<>Invoices_SubtotalLabel_t",
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"SubtotalLabel\")",
 					"class": "Invoice_SmallLabel",
 					"textAlign": "right",
 					"fill": "transparent",
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"Invoices_TaxLabel_t": {
+				"Invoices_TaxLabel": {
 					"type": "input",
 					"top": 95,
 					"left": 375,
 					"width": 109,
 					"height": 12,
-					"dataSource": "<>Invoices_TaxLabel_t",
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"TaxLabel\")",
 					"class": "Invoice_SmallLabel",
 					"textAlign": "right",
 					"fill": "transparent",
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"Invoices_ShippingLabel_t": {
+				"Invoices_ShippingLabel": {
 					"type": "input",
 					"top": 115,
 					"left": 375,
 					"width": 109,
 					"height": 12,
-					"dataSource": "<>Invoices_ShippingLabel_t",
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"ShippingLabel\")",
 					"class": "Invoice_SmallLabel",
 					"textAlign": "right",
 					"fill": "transparent",
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"Invoices_TotalLabel_t": {
+				"Invoices_TotalLabel": {
 					"type": "input",
 					"top": 149,
 					"left": 375,
 					"width": 109,
 					"height": 12,
-					"dataSource": "<>Invoices_TotalLabel_t",
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"TotalLabel\")",
 					"class": "Invoice_SmallLabel",
 					"textAlign": "right",
 					"fill": "transparent",

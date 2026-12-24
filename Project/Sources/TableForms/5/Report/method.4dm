@@ -10,5 +10,5 @@
 
 Case of 
 	: (Form event code=On Load)
-		OBJECT SET FORMAT([Products]ListPrice; <>Gen_MoneyFormat_t)
+		OBJECT SET FORMAT([Products]ListPrice; Gen_MoneyFormat)
 End case 

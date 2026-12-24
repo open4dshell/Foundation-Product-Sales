@@ -73,15 +73,20 @@
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"S1_Text1": {
-					"type": "text",
+				"Contacts_NameColumnLabel": {
+					"type": "input",
 					"top": 77,
 					"left": 3,
 					"width": 188,
 					"height": 13,
 					"sizingX": "grow",
 					"class": "ColumnHeader",
-					"text": "<<>Contacts_NameColumnLabel_t>"
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Contacts\"; \"NameColumnLabel\")",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none"
 				},
 				"S1_Field2": {
 					"type": "input",

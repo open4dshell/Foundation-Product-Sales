@@ -40,14 +40,19 @@
 					"stroke": "#FFFFFF",
 					"fill": "#FFFFFF"
 				},
-				"Text7": {
-					"type": "text",
+				"Invoices_NumberColumnLabel": {
+					"type": "input",
 					"top": 1,
 					"left": 3,
 					"width": 51,
 					"height": 20,
 					"class": "ColumnHeader",
-					"text": "<<>Invoices_NumberColumnLabel_t>"
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"NumberColumnLabel\")",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none"
 				},
 				"Text9": {
 					"type": "text",
@@ -102,14 +107,19 @@
 					"height": 16,
 					"pictureFormat": "scaled"
 				},
-				"Text3": {
-					"type": "text",
+				"Invoices_DateColumnLabel": {
+					"type": "input",
 					"top": 1,
 					"left": 60,
 					"width": 54,
 					"height": 20,
 					"class": "ColumnHeader",
-					"text": "<<>Invoices_DateColumnLabel_t>"
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"DateColumnLabel\")",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none"
 				},
 				"Invoice Date": {
 					"type": "input",

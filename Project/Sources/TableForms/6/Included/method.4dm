@@ -10,7 +10,7 @@
 
 Case of 
 	: (Form event code=On Display Detail)
-		OBJECT SET FORMAT([Invoices]Total; <>Gen_MoneyFormat_t)
+		OBJECT SET FORMAT([Invoices]Total; Gen_MoneyFormat)
 		//If (Displayed line number%2=0)
 		//OBJECT SET RGB COLORS(*;"RowBackground";-1;0x00FFFFFF)
 		//Else 

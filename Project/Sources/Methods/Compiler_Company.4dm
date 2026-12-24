@@ -27,18 +27,6 @@ C_LONGINT(COMPANY_OKBUTTON_I)
 C_LONGINT(COMPANY_EMAILBUTTON_I)
 C_LONGINT(COMPANY_WEBBUTTON_I)
 
-// Interprocess Variables
-
-C_TEXT(<>Company_NameLabel_t)
-C_TEXT(<>Company_AddressLabel_t)
-C_TEXT(<>Company_PhoneLabel_t)
-C_TEXT(<>Company_VoiceLabel_t)
-C_TEXT(<>Company_FaxLabel_t)
-C_TEXT(<>Company_EmailLabel_t)
-C_TEXT(<>Company_WebSiteLabel_t)
-C_TEXT(<>Company_InvoiceLabel_t)
-C_TEXT(<>Company_TermsLabel_t)
-
 // Arrays
 
 ARRAY TEXT(COMPANY_TERMSPOPUP_AT; 0)

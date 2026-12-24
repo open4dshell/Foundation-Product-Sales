@@ -14,34 +14,41 @@
 
 
 // Created by Dave Batton on Jul 13, 2004
+// Wayne Stewart, 2026-12-24 - State is shown for every country and no longer blanked; Australian and British order
 
 // ----------------------------------------------------
 
 
+var $style_t; $city_t; $state_t; $postalCode_t : Text
+
+$style_t:=Contacts_AddressStyle([Contacts]Country)
+
+// Two sets of the same three fields, so the Tab key follows the order shown
+OBJECT SET VISIBLE(*; "Contacts_US@"; $style_t#"Other")  // City, state, postal code
+OBJECT SET VISIBLE(*; "Contacts_Other@"; $style_t="Other")  // Postal code, city, province
+
+$city_t:=Fnd_VS_FieldName(->[Contacts]City)
+$state_t:=Fnd_VS_FieldName(->[Contacts]State)
+$postalCode_t:=Fnd_VS_FieldName(->[Contacts]PostalCode)
+
 Case of 
-	: ((Contacts_IsUSA([Contacts]Country)) | ([Contacts]Country=""))
-		OBJECT SET VISIBLE(*; "Contacts_USCity@"; True)
-		OBJECT SET VISIBLE(*; "Contacts_USState@"; True)
-		OBJECT SET VISIBLE(*; "Contacts_USZip@"; True)
-		OBJECT SET VISIBLE(*; "Contacts_OtherCity@"; False)
-		OBJECT SET VISIBLE(*; "Contacts_OtherPostal@"; False)
-		Contacts_StateLabel_t:=Fnd_Loc_GetString("Loc_Contacts"; "StateLabel")
-		Contacts_PostalCodeLabel_t:=Fnd_Loc_GetString("Loc_Contacts"; "ZipCodeLabel")
+	: ($style_t="US")
+		$state_t:=Fnd_Loc_GetString("Loc_Contacts"; "StateLabel")
+		$postalCode_t:=Fnd_Loc_GetString("Loc_Contacts"; "ZipCodeLabel")
 		
-	: ([Contacts]Country="Canada")
-		OBJECT SET VISIBLE(*; "Contacts_USCity@"; True)
-		OBJECT SET VISIBLE(*; "Contacts_USState@"; True)
-		OBJECT SET VISIBLE(*; "Contacts_USZip@"; True)
-		OBJECT SET VISIBLE(*; "Contacts_OtherCity@"; False)
-		OBJECT SET VISIBLE(*; "Contacts_OtherPostal@"; False)
-		Contacts_StateLabel_t:=Fnd_Loc_GetString("Loc_Contacts"; "ProvinceLabel")
-		Contacts_PostalCodeLabel_t:=Fnd_VS_FieldName(->[Contacts]PostalCode)
+	: ($style_t="Australia")
+		$city_t:=Fnd_Loc_GetString("Loc_Contacts"; "SuburbLabel")
+		$state_t:=Fnd_Loc_GetString("Loc_Contacts"; "StateLabel")
+		$postalCode_t:=Fnd_Loc_GetString("Loc_Contacts"; "PostcodeLabel")
 		
-	Else 
-		[Contacts]State:=""
-		OBJECT SET VISIBLE(*; "Contacts_USCity@"; False)
-		OBJECT SET VISIBLE(*; "Contacts_USState@"; False)
-		OBJECT SET VISIBLE(*; "Contacts_USZip@"; False)
-		OBJECT SET VISIBLE(*; "Contacts_OtherCity@"; True)
-		OBJECT SET VISIBLE(*; "Contacts_OtherPostal@"; True)
+	: ($style_t="British")
+		$postalCode_t:=Fnd_Loc_GetString("Loc_Contacts"; "PostcodeLabel")
+		
+	Else   // Canada and the rest
+		$state_t:=Fnd_Loc_GetString("Loc_Contacts"; "ProvinceLabel")
 End case 
+
+OBJECT SET TITLE(*; "Contacts_USCityLabel"; $city_t)
+OBJECT SET TITLE(*; "Contacts_OtherStateLabel"; $state_t)
+Contacts_StateLabel_t:=$state_t
+Contacts_PostalCodeLabel_t:=$postalCode_t

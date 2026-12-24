@@ -27,14 +27,14 @@
 					"left": 18,
 					"width": 363,
 					"height": 21,
-					"dataSource": "<>Pref_NavPaletteCheckbox_i",
 					"text": "Display Navigation Palette at Startup",
 					"class": "Fnd_IO_LargeControl",
 					"focusable": false,
 					"method": "ObjectMethods/Pref_NavPaletteCheckbox_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"dataSourceTypeHint": "integer"
 				},
 				"Pref_OffscreenButton_i": {
 					"type": "button",
@@ -43,7 +43,6 @@
 					"width": 90,
 					"height": 20,
 					"sizingY": "move",
-					"dataSource": "<>Pref_OffscreenButton_i",
 					"action": "accept",
 					"shortcutKey": "[Enter]",
 					"text": "Trap Enter",
@@ -60,7 +59,6 @@
 					"width": 90,
 					"height": 20,
 					"sizingY": "move",
-					"dataSource": "<>Pref_OffscreenButton_i",
 					"action": "cancel",
 					"shortcutKey": ".",
 					"shortcutAccel": true,
@@ -77,14 +75,14 @@
 					"left": 18,
 					"width": 363,
 					"height": 21,
-					"dataSource": "<>Contacts_AtStartupCheckbox_i",
 					"text": "Display Contacts at Startup",
 					"class": "Fnd_IO_LargeControl",
 					"focusable": false,
 					"method": "ObjectMethods/Contacts_AtStartupCheckbox_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"dataSourceTypeHint": "integer"
 				},
 				"Invoices_AtStartupCheckbox_i": {
 					"type": "checkbox",
@@ -92,14 +90,14 @@
 					"left": 18,
 					"width": 363,
 					"height": 21,
-					"dataSource": "<>Invoices_AtStartupCheckbox_i",
 					"text": "Display Invoices at Startup",
 					"class": "Fnd_IO_LargeControl",
 					"focusable": false,
 					"method": "ObjectMethods/Invoices_AtStartupCheckbox_i.4dm",
 					"events": [
 						"onClick"
-					]
+					],
+					"dataSourceTypeHint": "integer"
 				}
 			}
 		}

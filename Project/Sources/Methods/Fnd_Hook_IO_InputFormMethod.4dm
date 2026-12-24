@@ -49,10 +49,15 @@ Case of
 			: ($table_ptr=(->[Products]))
 				Fnd_SqNo_SetRecordID
 				
-				Fnd_Loc_FixLabelWidths(-><>Products_NumberLabel_t; ->[Products]ProductNumber; -><>Products_NameLabel_t; ->[Products]ProductName; -><>Products_DescriptionLabel_t; ->[Products]Description)
-				Fnd_Loc_FixLabelWidths(-><>Products_PriceLabel_t; ->[Products]ListPrice)
+				OBJECT SET TITLE(*; "Products_NumberLabel"; Fnd_Loc_GetString("Loc_Products"; "NumberLabel"))
+				OBJECT SET TITLE(*; "Products_NameLabel"; Fnd_Loc_GetString("Loc_Products"; "NameLabel"))
+				Gen_SetLabel("Products_DescriptionLabel"; Fnd_VS_FieldName(->[Products]Description))
+				Gen_SetLabel("Products_PriceLabel"; Fnd_VS_FieldName(->[Products]ListPrice))
 				
-				OBJECT SET FORMAT([Products]ListPrice; <>Gen_MoneyFormat_t)
+				Fnd_Loc_FixLabelWidths("Products_NumberLabel"; ->[Products]ProductNumber; "Products_NameLabel"; ->[Products]ProductName; "Products_DescriptionLabel"; ->[Products]Description)
+				Fnd_Loc_FixLabelWidths("Products_PriceLabel"; ->[Products]ListPrice)
+				
+				OBJECT SET FORMAT([Products]ListPrice; Gen_MoneyFormat)
 				
 				
 				

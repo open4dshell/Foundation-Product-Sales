@@ -48,7 +48,7 @@ Case of
 		Fnd_Out_AddField("InvoiceNumber"; 0; "Inv. No")
 		Fnd_Out_AddField("InvoiceDate"; 0; "Date")
 		Fnd_Out_AddField("contact.reversedFullName()"; 0; "Contact")
-		Fnd_Out_AddField("Total"; 0; ""; 0; <>Gen_MoneyFormat_t)
+		Fnd_Out_AddField("Total"; 0; ""; 0; Gen_MoneyFormat)
 		
 	: (Fnd_Gen_CurrentTable=(->[Contacts]))
 		Fnd_Out_AddField(New object(\
@@ -76,7 +76,7 @@ Case of
 			fo_field; "ListPrice"; \
 			fo_type; Is real; \
 			fo_style; Italic+Underline; \
-			fo_format; <>Gen_MoneyFormat_t; \
+			fo_format; Gen_MoneyFormat; \
 			fo_title; "List Price"))
 		
 End case 

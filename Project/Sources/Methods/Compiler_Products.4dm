@@ -18,9 +18,3 @@
 // ----------------------------------------------------
 
 
-C_TEXT(<>Products_NumberColumnLabel_t)
-C_TEXT(<>Products_NumberLabel_t)
-C_TEXT(<>Products_NameLabel_t)
-C_TEXT(<>Products_SelectNumberLabel_t)
-C_TEXT(<>Products_DescriptionLabel_t)
-C_TEXT(<>Products_PriceLabel_t)

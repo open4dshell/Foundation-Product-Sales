@@ -6,29 +6,35 @@
 //   Now checks that <>Contacts_AddRecordNumber_i is >0 rather than #0 to fix a bug.
 // Modified by Dave Batton on Aug 29, 2004
 //   Money formats are now handled procedurally.
+// Wayne Stewart, 2026-12-24 - shown with DIALOG; the line items are a Foundation included list
 // ----------------------------------------------------
 
-C_LONGINT(<>Invoices_FromContactID_i; <>Contacts_AddRecordNumber_i; $move_i)
+C_LONGINT($move_i)
 C_LONGINT($left_i; $top_i; $right_i; $bottom_i; $width_i; $height_i)
 C_TEXT($windowTitle_t)
 
 Case of 
 	: (Form event code=On Load)
+		OBJECT SET TITLE(*; "Invoices_NumberLabel"; Fnd_Loc_GetString("Loc_Invoices"; "NumberLabel"))
+		OBJECT SET TITLE(*; "Invoices_DateLabel"; Fnd_Loc_GetString("Loc_Invoices"; "DateLabel"))
+		OBJECT SET TITLE(*; "Invoices_ContactLabel"; Fnd_Loc_GetString("Loc_Invoices"; "ContactLabel"))
+		Gen_SetLabel("Invoices_TermsLabel"; Fnd_VS_FieldName(->[Invoices]Terms))
+		
 		// Properly size the "Number:" label
-		OBJECT GET COORDINATES(<>Invoices_NumberLabel_t; $left_i; $top_i; $right_i; $bottom_i)
-		OBJECT GET BEST SIZE(<>Invoices_NumberLabel_t; $width_i; $height_i)
-		OBJECT MOVE(<>Invoices_NumberLabel_t; $left_i; $top_i; $left_i+$width_i; $bottom_i; *)
+		OBJECT GET COORDINATES(*; "Invoices_NumberLabel"; $left_i; $top_i; $right_i; $bottom_i)
+		OBJECT GET BEST SIZE(*; "Invoices_NumberLabel"; $width_i; $height_i)
+		OBJECT MOVE(*; "Invoices_NumberLabel"; $left_i; $top_i; $left_i+$width_i; $bottom_i; *)
 		OBJECT MOVE([Invoices]InvoiceNumber; $width_i-($right_i-$left_i); 0)  // Adjust the position of the Invoice Number field.
 		
 		// Do the same to the "Terms:" label
-		OBJECT GET COORDINATES(<>Invoices_TermsLabel_t; $left_i; $top_i; $right_i; $bottom_i)
-		OBJECT GET BEST SIZE(<>Invoices_TermsLabel_t; $width_i; $height_i)
-		OBJECT MOVE(<>Invoices_TermsLabel_t; $left_i; $top_i; $left_i+$width_i; $bottom_i; *)
+		OBJECT GET COORDINATES(*; "Invoices_TermsLabel"; $left_i; $top_i; $right_i; $bottom_i)
+		OBJECT GET BEST SIZE(*; "Invoices_TermsLabel"; $width_i; $height_i)
+		OBJECT MOVE(*; "Invoices_TermsLabel"; $left_i; $top_i; $left_i+$width_i; $bottom_i; *)
 		OBJECT MOVE(Invoices_TermsPopup_at; $width_i-($right_i-$left_i); 0)  // Adjust the position of the Terms combo box.
 		
 		// We can use a Foundation routine for the "Customer:" label and field,
 		//   since we want to maintain the overall width of the two objects.
-		Fnd_Loc_FixLabelWidths(-><>Invoices_ContactLabel_t; ->Invoices_ContactName_t)
+		Fnd_Loc_FixLabelWidths("Invoices_ContactLabel"; ->Invoices_ContactName_t)
 		
 		// Localize the form.
 		$move_i:=Fnd_Gen_ButtonText(->Invoices_ViewContactButton_i; Fnd_Loc_GetString("Loc_Invoices"; "ViewButton"); Align right)
@@ -45,14 +51,7 @@ Case of
 		
 		Fnd_Gen_ButtonText(->Invoices_NewContactButton_i; Fnd_Loc_GetString("Loc_Invoices"; "NewButton"); Align right)
 		
-		$move_i:=Fnd_Gen_ButtonText(->Invoices_AddLineItemButton_i; Fnd_Loc_GetString("Loc_Invoices"; "AddItemButton"); Align left)
-		OBJECT MOVE(Invoices_LookupLineItemButton_i; $move_i; 0)
-		OBJECT MOVE(Invoices_DeleteLineItemButton_i; $move_i; 0)
-		
-		$move_i:=Fnd_Gen_ButtonText(->Invoices_LookupLineItemButton_i; Fnd_Loc_GetString("Loc_Invoices"; "LookupItemButton"); Align left)
-		OBJECT MOVE(Invoices_DeleteLineItemButton_i; $move_i; 0)
-		
-		Fnd_Gen_ButtonText(->Invoices_DeleteLineItemButton_i; Fnd_Loc_GetString("Loc_Invoices"; "DeleteItemButton"); Align left)
+		Fnd_Gen_ButtonText(->Invoices_LookupLineItemButton_i; Fnd_Loc_GetString("Loc_Invoices"; "LookupItemButton"); Align left)
 		
 		Fnd_Gen_ButtonText(->Invoices_PrintButton_i; Fnd_Loc_GetString("Loc_Invoices"; "PrintButton"); Align left)
 		
@@ -61,12 +60,22 @@ Case of
 		
 		Fnd_Gen_ButtonText(->Invoices_CancelButton_i; Fnd_Loc_GetString("Loc_Invoices"; "CancelButton"); Align right)
 		
-		OBJECT SET FORMAT([Invoices]Subtotal; <>Gen_MoneyFormat_t)  // DB040829 - Added
-		OBJECT SET FORMAT([Invoices]Tax; <>Gen_MoneyFormat_t)
-		OBJECT SET FORMAT([Invoices]Shipping; <>Gen_MoneyFormat_t)
-		OBJECT SET FORMAT([Invoices]Total; <>Gen_MoneyFormat_t)
+		OBJECT SET FORMAT([Invoices]Subtotal; Gen_MoneyFormat)  // DB040829 - Added
+		OBJECT SET FORMAT([Invoices]Tax; Gen_MoneyFormat)
+		OBJECT SET FORMAT([Invoices]Shipping; Gen_MoneyFormat)
+		OBJECT SET FORMAT([Invoices]Total; Gen_MoneyFormat)
 		
-		START TRANSACTION  // So we can undo changes to [Line Items] records.
+		Gen_SetLabel("Invoices_SubtotalLabel"; Fnd_VS_FieldName(->[Invoices]Subtotal))
+		Gen_SetLabel("Invoices_TaxLabel"; Fnd_VS_FieldName(->[Invoices]Tax))
+		Gen_SetLabel("Invoices_ShippingLabel"; Fnd_VS_FieldName(->[Invoices]Shipping))
+		Gen_SetLabel("Invoices_TotalLabel"; Fnd_VS_FieldName(->[Invoices]Total))
+		
+		// These last for one record. Form lasts for the whole visit, so set them each time.
+		Form.invoiceIsNew:=Is new record([Invoices])
+		Form.invoiceKeep:=False  // Fnd_Hook_IO_InputFormButton sets it when the invoice is to be kept
+		Form.contactsReadOnly:=Read only state([Contacts])  // Put back at On Unload
+		
+		START TRANSACTION  // So we can undo changes to the line items.
 		
 		If (Is new record(Current form table->))
 			// Unlike the other tables, we must assign an ID immediately for use by the line item records.
@@ -79,14 +88,14 @@ Case of
 			ALL RECORDS([CompanyInfo])
 			[Invoices]Terms:=[CompanyInfo]DefaultTerms
 			
-			// If <>Invoices_FromContactID_i has a value, we should use it as the ID number
-			//   of the associated contact.
-			If (<>Invoices_FromContactID_i#0)
-				[Invoices]Contact_ID:=<>Invoices_FromContactID_i
-				<>Invoices_FromContactID_i:=0
+			If (Storage.FPS=Null)
+				Gen_InitStorage
 			End if 
+			Use (Storage.FPS)
+				Storage.FPS.newContactRecord:=No current record
+			End use 
 			
-			<>Contacts_AddRecordNumber_i:=No current record
+			SAVE RECORD([Invoices])  // A line item can only be added to a saved invoice. Cancelling takes it out again.
 		End if 
 		
 		//SET WINDOW TITLE("Invoice "+String([Invoices]Invoice Number;"|Invoices_InvoiceNumberFormat"))
@@ -101,7 +110,14 @@ Case of
 		
 		// Update the variable that displays the related [Contacts] record.
 		Invoices_UpdateContactInfo
-		Invoices_LoadRelatedLineItems
+		
+		Fnd_Incl_Attach("Invoices-LineItems"; "lineItem"; Null; New object("orderBy"; "LineItem_ID asc"; "buttons"; "add delete"; "onCellChange"; "LineItems_CellChanged"; "onAddRow"; "LineItems_RowAdded"; "onDeleteRow"; "LineItems_RowDeleted"))
+		Fnd_Incl_Table(->[LineItems])
+		Fnd_Incl_AddField(->[LineItems]Quantity; 50; Fnd_Loc_GetString("Loc_Invoices"; "QuantityLabel"); Align right; ""; True)
+		Fnd_Incl_AddField(->[LineItems]ProductNumber; 90; Fnd_Loc_GetString("Loc_Invoices"; "ProductNumberLabel"); Align left; ""; True)
+		Fnd_Incl_AddField("product.ProductName"; 151; Fnd_VS_FieldName(->[Products]ProductName))
+		Fnd_Incl_AddField(->[LineItems]SellPrice; 85; Fnd_VS_FieldName(->[LineItems]SellPrice); Align right; Gen_MoneyFormat; True)
+		Fnd_Incl_AddField(->[LineItems]Extended; 95; Fnd_VS_FieldName(->[LineItems]Extended); Align right; Gen_MoneyFormat)
 		
 		Fnd_Menu_Window_Add
 		
@@ -109,27 +125,38 @@ Case of
 	: (Form event code=On Outside Call)
 		// If the user clicked the New button to add a new contact, we'll get
 		//   get an Outside Call when (if) the record gets saved.
-		If (<>Contacts_AddRecordNumber_i>0)  // DB040522 - Changed from #0 to >0 to fix a bug.
+		If (Storage.FPS.newContactRecord>0)  // DB040522 - Changed from #0 to >0 to fix a bug.
 			READ ONLY([Contacts])
-			GOTO RECORD([Contacts]; <>Contacts_AddRecordNumber_i)
+			GOTO RECORD([Contacts]; Storage.FPS.newContactRecord)
 			[Invoices]Contact_ID:=[Contacts]Contact_ID
-			<>Contacts_AddRecordNumber_i:=0
+			Use (Storage.FPS)
+				Storage.FPS.newContactRecord:=0
+			End use 
 		End if 
 		// Update the variable that displays the related [Contacts] record.
 		// It may have just been updated.
 		Invoices_UpdateContactInfo
 		
 	: (Form event code=On Unload)
-		If (Record number(Current form table->)=New record)
-			Fnd_SqNo_Put("Invoice Number"; [Invoices]InvoiceNumber)
+		If (Bool(Form.invoiceKeep))
+			VALIDATE TRANSACTION
+		Else 
+			If (Bool(Form.invoiceIsNew))
+				Fnd_SqNo_Put("Invoice Number"; [Invoices]InvoiceNumber)
+			End if 
+			CANCEL TRANSACTION
 		End if 
-		CANCEL TRANSACTION
+		
+		If (Not(Bool(Form.contactsReadOnly)))
+			READ WRITE([Contacts])  // This form makes it read-only, and it can be opened over a contact
+		End if 
 End case 
 
-If (Record number([LineItems])=No current record)
-	DISABLE BUTTON(->Invoices_DeleteLineItemButton_i)
-Else 
-	ENABLE BUTTON(->Invoices_DeleteLineItemButton_i)
-End if 
-
 Fnd_IO_InputFormMethod
+
+If ((Form event code=On Load) && (Bool(Form.invoiceIsNew)))
+	OBJECT SET ENABLED(*; "Fnd_IO_FirstButton_i"; False)  // Already saved, so Foundation takes it for an existing record
+	OBJECT SET ENABLED(*; "Fnd_IO_PrevButton_i"; False)
+	OBJECT SET ENABLED(*; "Fnd_IO_NextButton_i"; False)
+	OBJECT SET ENABLED(*; "Fnd_IO_LastButton_i"; False)
+End if 

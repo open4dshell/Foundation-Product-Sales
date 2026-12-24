@@ -1,1222 +1,4 @@
 {
-	"VS_Table002_EN": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fnd_List",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "List_Name",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "List_Blob",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table003_EN": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fnd_SqNo",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Group_Name",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Next_Number",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Recycle_Bin",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Designer_Only",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table009_EN": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fnd_Pref",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Owner",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Name",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Type",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Value",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table002_SW": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fnd_List",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "List_Name",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "List_Blob",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table003_SW": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fnd_SqNo",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Group_Name",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Next_Number",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Recycle_Bin",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Designer_Only",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table004_SW": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Contacts",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Contact_ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "First Name",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Last Name",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Company",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Address",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "City",
-				"ref": 9,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "State",
-				"ref": 10,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Postal Code",
-				"ref": 11,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Country",
-				"ref": 12,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Phone",
-				"ref": 13,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fax",
-				"ref": 14,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Email Address",
-				"ref": 15,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Web Site",
-				"ref": 16,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Notes",
-				"ref": 17,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table005_SW": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Products",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Product_ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Product Number",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Product Name",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Description",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "List Price",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table006_SW": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Invoices",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Invoice_ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Contact_ID",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Invoice Number",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Invoice Date",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Subtotal",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Tax",
-				"ref": 9,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Shipping",
-				"ref": 10,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Total",
-				"ref": 11,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Terms",
-				"ref": 12,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table007_SW": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Line Items",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "LineItem_ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Invoice_ID",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Product_ID",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Quantity",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "List Price",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Sell Price",
-				"ref": 9,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Extended",
-				"ref": 10,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Product Number",
-				"ref": 11,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table008_SW": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Company Info",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Company_ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Company Name",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Address",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Phone",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fax",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Email Address",
-				"ref": 9,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Web Site",
-				"ref": 10,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Default Terms",
-				"ref": 11,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table009_SW": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fnd_Pref",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Owner",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Name",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Type",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Value",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table002_MY": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fnd_List",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "List_Name",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "List_Blob",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table003_MY": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fnd_SqNo",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Group_Name",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Next_Number",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Recycle_Bin",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Designer_Only",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table004_MY": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Contacts",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Contact_ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "First Name",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Last Name",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Company",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Address",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "City",
-				"ref": 9,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "State",
-				"ref": 10,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Postal Code",
-				"ref": 11,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Country",
-				"ref": 12,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Phone",
-				"ref": 13,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fax",
-				"ref": 14,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Email Address",
-				"ref": 15,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Web Site",
-				"ref": 16,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Notes",
-				"ref": 17,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table005_MY": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Products",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Product_ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Product Number",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Product Name",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Description",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "List Price",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table006_MY": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Invoices",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Invoice_ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Contact_ID",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Invoice Number",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Invoice Date",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Subtotal",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Tax",
-				"ref": 9,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Shipping",
-				"ref": 10,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Total",
-				"ref": 11,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Terms",
-				"ref": 12,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table007_MY": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Line Items",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "LineItem_ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Invoice_ID",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Product_ID",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Quantity",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "List Price",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Sell Price",
-				"ref": 9,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Extended",
-				"ref": 10,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Product Number",
-				"ref": 11,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table008_MY": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Company Info",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Company_ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Company Name",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Address",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Phone",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fax",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Email Address",
-				"ref": 9,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Web Site",
-				"ref": 10,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Default Terms",
-				"ref": 11,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
-	"VS_Table009_MY": {
-		"lineHeight": 18,
-		"editable": false,
-		"items": [
-			{
-				"text": "  ` Table Name",
-				"ref": 1,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Fnd_Pref",
-				"ref": 2,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "  ` Field Names",
-				"ref": 3,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "ID",
-				"ref": 4,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Owner",
-				"ref": 5,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Name",
-				"ref": 6,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Type",
-				"ref": 7,
-				"editable": true,
-				"collapsed": true
-			},
-			{
-				"text": "Value",
-				"ref": 8,
-				"editable": true,
-				"collapsed": true
-			}
-		]
-	},
 	"Fnd_List": {
 		"lineHeight": 18,
 		"editable": true,
@@ -1684,7 +466,7 @@
 				"collapsed": true
 			},
 			{
-				"text": "Email Address",
+				"text": "Email",
 				"ref": 15,
 				"editable": true,
 				"collapsed": true
@@ -3415,56 +2197,68 @@
 				"collapsed": true
 			},
 			{
-				"text": "  ` Input Form Messages",
+				"text": "SuburbLabel",
 				"ref": 22,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "RecordWillBeSaved",
+				"text": "PostcodeLabel",
 				"ref": 23,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "SaveChanges",
+				"text": "  ` Input Form Messages",
 				"ref": 24,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "  ` Confirm Dialog Buttons",
+				"text": "RecordWillBeSaved",
 				"ref": 25,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "SaveButton",
+				"text": "SaveChanges",
 				"ref": 26,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "CancelButton",
+				"text": "  ` Confirm Dialog Buttons",
 				"ref": 27,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "NotYetButton",
+				"text": "SaveButton",
 				"ref": 28,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "  ` Find Dialog",
+				"text": "CancelButton",
 				"ref": 29,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "AnyNameField",
+				"text": "NotYetButton",
 				"ref": 30,
+				"editable": true,
+				"collapsed": true
+			},
+			{
+				"text": "  ` Find Dialog",
+				"ref": 31,
+				"editable": true,
+				"collapsed": true
+			},
+			{
+				"text": "AnyNameField",
+				"ref": 32,
 				"editable": true,
 				"collapsed": true
 			}
@@ -4729,56 +3523,68 @@
 				"collapsed": true
 			},
 			{
-				"text": "  ` Input Form Messages",
+				"text": "Suburb/City",
 				"ref": 22,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "This record will be saved so it can be linked to the invoice.",
+				"text": "Postcode",
 				"ref": 23,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Would you like to save your changes first?",
+				"text": "  ` Input Form Messages",
 				"ref": 24,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "  ` Confirm Dialog Buttons",
+				"text": "This record will be saved so it can be linked to the invoice.",
 				"ref": 25,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Save",
+				"text": "Would you like to save your changes first?",
 				"ref": 26,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Cancel",
+				"text": "  ` Confirm Dialog Buttons",
 				"ref": 27,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Not Yet",
+				"text": "Save",
 				"ref": 28,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "  ` Find Dialog",
+				"text": "Cancel",
 				"ref": 29,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Any Name Field",
+				"text": "Not Yet",
 				"ref": 30,
+				"editable": true,
+				"collapsed": true
+			},
+			{
+				"text": "  ` Find Dialog",
+				"ref": 31,
+				"editable": true,
+				"collapsed": true
+			},
+			{
+				"text": "Any Name Field",
+				"ref": 32,
 				"editable": true,
 				"collapsed": true
 			}
@@ -4915,56 +3721,68 @@
 				"collapsed": true
 			},
 			{
-				"text": "  ` Input Form Messages",
+				"text": "Ville",
 				"ref": 22,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Cet enregistrement sera sauvegardé pour qu'il puisse être lié à la facture.",
+				"text": "Code postal",
 				"ref": 23,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Veuillez d'abord enregistrer vos modifications ?",
+				"text": "  ` Input Form Messages",
 				"ref": 24,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "  ` Confirm Dialog Buttons",
+				"text": "Cet enregistrement sera sauvegardé pour qu'il puisse être lié à la facture.",
 				"ref": 25,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Enregistrer",
+				"text": "Veuillez d'abord enregistrer vos modifications ?",
 				"ref": 26,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Annuler",
+				"text": "  ` Confirm Dialog Buttons",
 				"ref": 27,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Pas encore",
+				"text": "Enregistrer",
 				"ref": 28,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "  ` Find Dialog",
+				"text": "Annuler",
 				"ref": 29,
 				"editable": true,
 				"collapsed": true
 			},
 			{
-				"text": "Tout champ \"Nom\"",
+				"text": "Pas encore",
 				"ref": 30,
+				"editable": true,
+				"collapsed": true
+			},
+			{
+				"text": "  ` Find Dialog",
+				"ref": 31,
+				"editable": true,
+				"collapsed": true
+			},
+			{
+				"text": "Tout champ \"Nom\"",
+				"ref": 32,
 				"editable": true,
 				"collapsed": true
 			}
@@ -5101,7 +3919,7 @@
 				"collapsed": true
 			},
 			{
-				"text": "Email Address",
+				"text": "Email",
 				"ref": 9,
 				"editable": true,
 				"collapsed": true

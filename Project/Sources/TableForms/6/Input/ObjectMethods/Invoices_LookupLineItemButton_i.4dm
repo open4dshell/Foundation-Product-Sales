@@ -8,30 +8,31 @@
 // ----------------------------------------------------
 
 
-C_LONGINT($productID)
+var $productID_i : Integer
+var $product_e; $line_e; $status_o : Object
 
-Case of 
-	: (Form event code=On Clicked)
-		ALL RECORDS([Products])
-		$productID:=LineItems_SelectProduct
+ALL RECORDS([Products])
+$productID_i:=LineItems_SelectProduct
+
+If (OK=1)
+	$product_e:=ds.Products.get($productID_i)
+	
+	If ($product_e#Null)
+		$line_e:=ds.LineItems.new()
+		LineItems_RowAdded(New object("entity"; $line_e))  // Its ID and quantity
+		$line_e.Invoice_ID:=[Invoices]Invoice_ID
+		$line_e.Product_ID:=$product_e.Product_ID
+		$line_e.ProductNumber:=$product_e.ProductNumber
+		$line_e.ListPrice:=$product_e.ListPrice
+		$line_e.SellPrice:=$product_e.ListPrice
+		$line_e.Extended:=Round($line_e.Quantity*$line_e.SellPrice; 2)
+		$status_o:=$line_e.save()
 		
-		If (OK=1)
-			QUERY([Products]; [Products]Product_ID=$productID)
-			
-			If (Records in selection([Products])=1)
-				CREATE RECORD([LineItems])
-				Fnd_SqNo_SetRecordID
-				[LineItems]Invoice_ID:=[Invoices]Invoice_ID
-				[LineItems]Quantity:=1
-				[LineItems]Product_ID:=[Products]Product_ID
-				[LineItems]ProductNumber:=[Products]ProductNumber
-				[LineItems]ListPrice:=[Products]ListPrice
-				[LineItems]SellPrice:=[Products]ListPrice
-				LineItems_UpdateExtended  // This will save the record and reload them all.
-				
-			Else 
-				TRACE  // This shouldn't happen!
-				
-			End if 
+		If ($status_o.success)
+			Fnd_Incl_Update("Invoices-LineItems")
+			Invoices_UpdateTotal
+		Else 
+			Fnd_Dlg_Alert($status_o.statusText)
 		End if 
-End case 
+	End if 
+End if 

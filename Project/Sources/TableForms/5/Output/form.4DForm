@@ -62,14 +62,19 @@
 					"borderStyle": "none",
 					"contextMenu": "none"
 				},
-				"S1_Text1": {
-					"type": "text",
+				"Products_NumberColumnLabel": {
+					"type": "input",
 					"top": 77,
 					"left": 3,
 					"width": 88,
 					"height": 13,
 					"class": "ColumnHeader",
-					"text": "<<>Products_NumberColumnLabel_t>"
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Products\"; \"NumberColumnLabel\")",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none"
 				},
 				"Picture1": {
 					"type": "picture",

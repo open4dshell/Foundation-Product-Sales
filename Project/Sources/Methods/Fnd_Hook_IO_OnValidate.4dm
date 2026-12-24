@@ -62,13 +62,13 @@ Case of
 	: ($table_ptr=(->[Contacts]))
 		Case of 
 			: ($formName_t="Input@")
-				<>Contacts_AddRecordNumber_i:=Record number([Contacts])  // The [Invoices].Input form will check this.
+				If (Storage.FPS=Null)
+					Gen_InitStorage
+				End if 
+				Use (Storage.FPS)
+					Storage.FPS.newContactRecord:=Record number([Contacts])  // The [Invoices].Input form will check this.
+				End use 
 				
-		End case 
-	: ($table_ptr=(->[Invoices]))
-		Case of 
-			: ($formName_t="Input@")
-				VALIDATE TRANSACTION
 		End case 
 End case 
 

@@ -40,4 +40,11 @@ ARRAY REAL(LINEITEMS_PRODUCTPRICES_AR; 0)
 
 If (False)  // Parameter declarations should never be run
 	C_LONGINT(LineItems_SelectProduct; $0)
+	
+	C_OBJECT(LineItems_CellChanged; $1)
+	C_BOOLEAN(LineItems_CellChanged; $0)
+	C_OBJECT(LineItems_RowAdded; $1)
+	C_BOOLEAN(LineItems_RowAdded; $0)
+	C_OBJECT(LineItems_RowDeleted; $1)
+	C_BOOLEAN(LineItems_RowDeleted; $0)
 End if

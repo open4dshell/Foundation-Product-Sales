@@ -34,5 +34,21 @@ $allow_b:=True  // True = let Foundation handle the button normally.
 
 //MARK:- Your code
 
+// The invoice and its line items are in a transaction: [Invoices].Input validates it at
+//   On Unload if invoiceKeep is True, otherwise cancels it
+If (Fnd_Gen_CurrentTable=(->[Invoices]))
+	Case of 
+		: (($button_t="save@") | ($button_t="first") | ($button_t="previous") | ($button_t="next") | ($button_t="last"))  // save_close is Save, from the close box
+			If (Locked([Invoices]))
+				Form.invoiceKeep:=False  // The total can't be saved, so the line items aren't either
+			Else 
+				Invoices_UpdateTotal
+				Form.invoiceKeep:=True
+			End if 
+		: ($button_t="cancel@")
+			Form.invoiceKeep:=False
+	End case 
+End if 
+
 
 //MARK:- End of your code

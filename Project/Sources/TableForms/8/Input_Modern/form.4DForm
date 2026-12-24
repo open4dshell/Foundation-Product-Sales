@@ -33,7 +33,7 @@
 					"left": 94,
 					"width": 285,
 					"height": 16,
-					"dataSource": "[Company Info:8]Company Name:2",
+					"dataSource": "[CompanyInfo:8]CompanyName:2",
 					"class": "LargeField Fnd_ThemeField",
 					"textAlign": "left",
 					"contextMenu": "none",
@@ -51,7 +51,7 @@
 					"left": 94,
 					"width": 285,
 					"height": 64,
-					"dataSource": "[Company Info:8]Address:3",
+					"dataSource": "[CompanyInfo:8]Address:3",
 					"class": "LargeField Fnd_ThemeField",
 					"textAlign": "left",
 					"contextMenu": "none",
@@ -67,7 +67,7 @@
 					"left": 94,
 					"width": 134,
 					"height": 16,
-					"dataSource": "[Company Info:8]Phone:4",
+					"dataSource": "[CompanyInfo:8]Phone:4",
 					"class": "LargeField Fnd_ThemeField",
 					"textAlign": "left",
 					"contextMenu": "none",
@@ -82,7 +82,7 @@
 					"left": 244,
 					"width": 135,
 					"height": 16,
-					"dataSource": "[Company Info:8]Fax:5",
+					"dataSource": "[CompanyInfo:8]Fax:5",
 					"class": "LargeField Fnd_ThemeField",
 					"textAlign": "left",
 					"contextMenu": "none",
@@ -97,7 +97,7 @@
 					"left": 94,
 					"width": 258,
 					"height": 16,
-					"dataSource": "[Company Info:8]Email Address:6",
+					"dataSource": "[CompanyInfo:8]EmailAddress:6",
 					"class": "LargeField Fnd_ThemeField",
 					"textAlign": "left",
 					"contextMenu": "none",
@@ -115,7 +115,7 @@
 					"left": 94,
 					"width": 258,
 					"height": 16,
-					"dataSource": "[Company Info:8]Web Site:7",
+					"dataSource": "[CompanyInfo:8]WebSite:7",
 					"class": "LargeField Fnd_ThemeField",
 					"textAlign": "left",
 					"contextMenu": "none",
@@ -149,9 +149,9 @@
 					"height": 13,
 					"class": "SmallLabel",
 					"textAlign": "left",
-					"text": "<<>Company_VoiceLabel_t>"
+					"text": "Voice"
 				},
-				"Text16": {
+				"Company_FaxLabel": {
 					"type": "text",
 					"top": 149,
 					"left": 243,
@@ -159,7 +159,7 @@
 					"height": 13,
 					"class": "SmallLabel",
 					"textAlign": "left",
-					"text": "<<>Company_FaxLabel_t>"
+					"text": "<?5>"
 				},
 				"Company_EmailButton_i": {
 					"type": "pictureButton",
@@ -200,104 +200,74 @@
 					"width": 308,
 					"stroke": "#AAAAAA"
 				},
-				"Text2": {
+				"Company_InvoiceLabel": {
 					"type": "text",
 					"top": 241,
 					"left": 19,
 					"width": 276,
 					"height": 16,
 					"class": "LargeLabel",
-					"text": "<<>Company_InvoiceLabel_t>"
+					"text": "Invoices"
 				},
-				"Company_AddressLabel_t": {
-					"type": "input",
+				"Company_AddressLabel": {
+					"type": "text",
 					"top": 52,
 					"left": 20,
 					"width": 66,
 					"height": 16,
-					"dataSource": "<>Company_AddressLabel_t",
 					"class": "LargeLabel",
 					"textAlign": "right",
-					"focusable": false,
-					"fill": "transparent",
-					"borderStyle": "none",
-					"enterable": false,
-					"contextMenu": "none"
+					"text": "<?3>"
 				},
-				"Company_NameLabel_t": {
-					"type": "input",
+				"Company_NameLabel": {
+					"type": "text",
 					"top": 21,
 					"left": 20,
 					"width": 66,
 					"height": 16,
-					"dataSource": "<>Company_NameLabel_t",
 					"class": "LargeLabel",
 					"textAlign": "right",
-					"focusable": false,
-					"fill": "transparent",
-					"borderStyle": "none",
-					"enterable": false,
-					"contextMenu": "none"
+					"text": "Company:"
 				},
-				"Company_PhoneLabel_t": {
-					"type": "input",
+				"Company_PhoneLabel": {
+					"type": "text",
 					"top": 130,
 					"left": 20,
 					"width": 66,
 					"height": 16,
-					"dataSource": "<>Company_PhoneLabel_t",
 					"class": "LargeLabel",
 					"textAlign": "right",
-					"focusable": false,
-					"fill": "transparent",
-					"borderStyle": "none",
-					"enterable": false,
-					"contextMenu": "none"
+					"text": "<?4>"
 				},
-				"Company_EmailLabel_t": {
-					"type": "input",
+				"Company_EmailLabel": {
+					"type": "text",
 					"top": 174,
 					"left": 20,
 					"width": 66,
 					"height": 16,
-					"dataSource": "<>Company_EmailLabel_t",
 					"class": "LargeLabel",
 					"textAlign": "right",
-					"focusable": false,
-					"fill": "transparent",
-					"borderStyle": "none",
-					"enterable": false,
-					"contextMenu": "none"
+					"text": "<?6>"
 				},
-				"Company_WebSiteLabel_t": {
-					"type": "input",
+				"Company_WebSiteLabel": {
+					"type": "text",
 					"top": 205,
 					"left": 20,
 					"width": 66,
 					"height": 16,
-					"dataSource": "<>Company_WebSiteLabel_t",
 					"class": "LargeLabel",
 					"textAlign": "right",
-					"focusable": false,
-					"fill": "transparent",
-					"borderStyle": "none",
-					"enterable": false,
-					"contextMenu": "none"
+					"text": "<?7>"
 				},
-				"Company_TermsLabel_t": {
-					"type": "input",
+				"Company_TermsLabel": {
+					"type": "text",
 					"top": 272,
 					"left": 20,
 					"width": 91,
 					"height": 16,
-					"dataSource": "<>Company_TermsLabel_t",
 					"class": "LargeLabel",
 					"textAlign": "right",
-					"focusable": false,
-					"fill": "transparent",
-					"borderStyle": "none",
-					"enterable": false,
-					"contextMenu": "none"
+					"text": "<?8>"
 				}
 			}
 		}
@@ -316,5 +286,9 @@
 			"View 8": {},
 			"View 9": {}
 		}
+	},
+	"$4d": {
+		"version": "1",
+		"kind": "form"
 	}
 }

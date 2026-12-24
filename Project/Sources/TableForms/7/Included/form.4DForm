@@ -37,15 +37,20 @@
 					"height": 18,
 					"stroke": "#FFFFFF"
 				},
-				"Text7": {
-					"type": "text",
+				"Invoices_QuantityLabel": {
+					"type": "input",
 					"top": 1,
 					"left": 1,
 					"width": 40,
 					"height": 17,
 					"class": "ColumnHeader",
 					"textAlign": "right",
-					"text": "<<>Invoices_QuantityLabel_t>"
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"QuantityLabel\")",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none"
 				},
 				"Text9": {
 					"type": "text",
@@ -193,14 +198,19 @@
 					"enterable": false,
 					"contextMenu": "none"
 				},
-				"Text4": {
-					"type": "text",
+				"Invoices_ProductNumberLabel": {
+					"type": "input",
 					"top": 1,
 					"left": 49,
 					"width": 81,
 					"height": 17,
 					"class": "ColumnHeader",
-					"text": "<<>Invoices_ProductNumberLabel_t>"
+					"dataSource": "Fnd_Loc_GetString(\"Loc_Invoices\"; \"ProductNumberLabel\")",
+					"focusable": false,
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none"
 				}
 			}
 		}

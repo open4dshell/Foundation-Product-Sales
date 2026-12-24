@@ -9,5 +9,3 @@
 
 // Returns: Nothing
 // ----------------------------------------------------
-
-C_LONGINT(<>Pref_OffscreenButton_i; <>Pref_NavPaletteCheckbox_i)

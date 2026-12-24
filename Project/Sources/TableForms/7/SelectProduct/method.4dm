@@ -22,9 +22,9 @@ Case of
 		OBJECT MOVE(LineItems_CancelButton_i; $move_i; 0)
 		Fnd_Gen_ButtonText(->LineItems_CancelButton_i; Fnd_Loc_GetString("Loc_General"; "CancelButton"); Align right)
 		
-		OBJECT SET FORMAT(LineItems_ProductPrices_ar; <>Gen_MoneyFormat_t)  // DB040829 - Added
+		OBJECT SET FORMAT(LineItems_ProductPrices_ar; Gen_MoneyFormat)  // DB040829 - Added
 		
-		OBJECT SET TITLE(*; "ProductNumberHeader"; <>Products_SelectNumberLabel_t)
+		OBJECT SET TITLE(*; "ProductNumberHeader"; Fnd_Loc_GetString("Loc_Products"; "SelectNumberLabel"))
 		
 End case 
 

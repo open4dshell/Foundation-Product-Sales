@@ -22,7 +22,16 @@ Case of
 		End case 
 		
 		
-		Fnd_Loc_FixLabelWidths(-><>Company_NameLabel_t; ->[CompanyInfo]CompanyName; -><>Company_AddressLabel_t; ->[CompanyInfo]Address; -><>Company_PhoneLabel_t; ->[CompanyInfo]Phone; -><>Company_EmailLabel_t; ->[CompanyInfo]EmailAddress; -><>Company_WebSiteLabel_t; ->[CompanyInfo]WebSite)
+		OBJECT SET TITLE(*; "Company_NameLabel"; Fnd_Loc_GetString("Loc_Company"; "NameLabel"))
+		OBJECT SET TITLE(*; "Company_VoiceLabel"; Fnd_Loc_GetString("Loc_Company"; "VoiceLabel"))
+		OBJECT SET TITLE(*; "Company_InvoiceLabel"; Fnd_Loc_GetString("Loc_Company"; "InvoicesLabel"))
+		Gen_SetLabel("Company_AddressLabel"; Fnd_VS_FieldName(->[CompanyInfo]Address))
+		Gen_SetLabel("Company_PhoneLabel"; Fnd_VS_FieldName(->[CompanyInfo]Phone))
+		Gen_SetLabel("Company_EmailLabel"; Fnd_VS_FieldName(->[CompanyInfo]EmailAddress))
+		Gen_SetLabel("Company_WebSiteLabel"; Fnd_VS_FieldName(->[CompanyInfo]WebSite))
+		Gen_SetLabel("Company_TermsLabel"; Fnd_VS_FieldName(->[CompanyInfo]DefaultTerms))
+		
+		Fnd_Loc_FixLabelWidths("Company_NameLabel"; ->[CompanyInfo]CompanyName; "Company_AddressLabel"; ->[CompanyInfo]Address; "Company_PhoneLabel"; ->[CompanyInfo]Phone; "Company_EmailLabel"; ->[CompanyInfo]EmailAddress; "Company_WebSiteLabel"; ->[CompanyInfo]WebSite)
 		
 		// Move the "Voice" label back under the Phone field.
 		
@@ -30,7 +39,7 @@ Case of
 		OBJECT GET COORDINATES(*; "Company_VoiceLabel"; $left_i; $top_i; $right_i; $bottom_i)
 		OBJECT MOVE(*; "Company_VoiceLabel"; $fieldLeft_i; $top_i; $right_i; $bottom_i; *)
 		
-		Fnd_Loc_FixLabelWidths(-><>Company_TermsLabel_t; ->Company_TermsPopup_at)
+		Fnd_Loc_FixLabelWidths("Company_TermsLabel"; ->Company_TermsPopup_at)
 		
 		If (Is new record(Current form table->))
 			Fnd_SqNo_SetRecordID

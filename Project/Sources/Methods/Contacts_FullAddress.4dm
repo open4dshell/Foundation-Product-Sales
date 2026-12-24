@@ -20,12 +20,15 @@
 
 
 // Created by 4D, Inc. on May 2, 2003
+// Wayne Stewart, 2026-12-24 - Australian and British layouts; State shown in brackets where the postal code comes first
 
 // ----------------------------------------------------
 
 
 C_BOOLEAN($1; $2; $withName; $withCountry)
 C_TEXT($0; $fullAddress)
+
+var $cityLine; $style_t : Text
 
 $withName:=$1
 $withCountry:=$2
@@ -49,29 +52,28 @@ If ([Contacts]Address#"")
 	$fullAddress:=$fullAddress+[Contacts]Address+Char(Carriage return)
 End if 
 
-If ((Contacts_IsUSA([Contacts]Country)) | ([Contacts]Country="Canada"))
-	$fullAddress:=$fullAddress+[Contacts]City
-End if 
+$style_t:=Contacts_AddressStyle([Contacts]Country)
 
-If ([Contacts]State#"")
-	If ([Contacts]City#"")
-		$fullAddress:=$fullAddress+", "
-	End if 
-	$fullAddress:=$fullAddress+[Contacts]State
-End if 
-
-If ([Contacts]PostalCode#"")
-	If ((Contacts_IsUSA([Contacts]Country)) | ([Contacts]Country="Canada"))
-		If (([Contacts]City#"") | ([Contacts]State#""))
-			$fullAddress:=$fullAddress+" "
+Case of 
+	: (($style_t="Australia") | ($style_t="British"))  // Wallington  VIC  3222
+		$cityLine:=New collection([Contacts]City; [Contacts]State; [Contacts]PostalCode).join("  "; ck ignore null or empty)
+		
+	: (($style_t="US") | ($style_t="Canada"))  // Portland, OR 97201
+		$cityLine:=[Contacts]City
+		If (([Contacts]City#"") & ([Contacts]State#""))
+			$cityLine:=$cityLine+","
 		End if 
-	End if 
-	$fullAddress:=$fullAddress+[Contacts]PostalCode
-End if 
+		$cityLine:=Fnd_Text_StripSpaces($cityLine+" "+[Contacts]State+" "+[Contacts]PostalCode; 1+2+4)  // Any part may be blank
+		
+	Else   // 33012 Oviedo (Asturias)
+		$cityLine:=[Contacts]PostalCode+" "+[Contacts]City
+		If ([Contacts]State#"")
+			$cityLine:=$cityLine+" ("+[Contacts]State+")"
+		End if 
+		$cityLine:=Fnd_Text_StripSpaces($cityLine; 1+2+4)
+End case 
 
-If (Not((Contacts_IsUSA([Contacts]Country)) | ([Contacts]Country="Canada")))
-	$fullAddress:=$fullAddress+" "+[Contacts]City
-End if 
+$fullAddress:=$fullAddress+$cityLine
 
 If (([Contacts]City#"") | ([Contacts]State#"") | ([Contacts]PostalCode#""))
 	$fullAddress:=$fullAddress+Char(Carriage return)
