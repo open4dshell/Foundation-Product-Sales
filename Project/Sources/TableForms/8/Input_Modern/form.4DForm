@@ -6,9 +6,9 @@
 	"rightMargin": 20,
 	"bottomMargin": 60,
 	"markerHeader": 15,
-	"markerBody": 200,
-	"markerBreak": 220,
-	"markerFooter": 240,
+	"markerBody": 207,
+	"markerBreak": 227,
+	"markerFooter": 247,
 	"events": [
 		"onLoad",
 		"onOutsideCall",
@@ -32,9 +32,8 @@
 					"top": 21,
 					"left": 94,
 					"width": 285,
-					"height": 16,
 					"dataSource": "[CompanyInfo:8]CompanyName:2",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -43,7 +42,8 @@
 					"method": "ObjectMethods/Department Name6.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Department Name": {
 					"type": "input",
@@ -66,39 +66,38 @@
 					"top": 130,
 					"left": 94,
 					"width": 134,
-					"height": 16,
 					"dataSource": "[CompanyInfo:8]Phone:4",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"method": "ObjectMethods/Department Name12.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Department Name13": {
 					"type": "input",
 					"top": 130,
 					"left": 244,
 					"width": 135,
-					"height": 16,
 					"dataSource": "[CompanyInfo:8]Fax:5",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"method": "ObjectMethods/Department Name13.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Department Name3": {
 					"type": "input",
-					"top": 174,
+					"top": 181,
 					"left": 94,
 					"width": 258,
-					"height": 16,
 					"dataSource": "[CompanyInfo:8]EmailAddress:6",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -107,16 +106,16 @@
 					"method": "ObjectMethods/Department Name3.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Department Name4": {
 					"type": "input",
-					"top": 205,
+					"top": 212,
 					"left": 94,
 					"width": 258,
-					"height": 16,
 					"dataSource": "[CompanyInfo:8]WebSite:7",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -125,16 +124,16 @@
 					"method": "ObjectMethods/Department Name4.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Company_TermsPopup_at": {
 					"type": "combo",
-					"top": 270,
+					"top": 277,
 					"left": 119,
 					"width": 263,
-					"height": 20,
 					"dataSource": "Company_TermsPopup_at",
-					"class": "LargeField",
+					"class": "LargeField Fnd_ThemeHeight",
 					"method": "ObjectMethods/Company_TermsPopup_at.4dm",
 					"events": [
 						"onClick",
@@ -143,27 +142,27 @@
 				},
 				"Company_VoiceLabel": {
 					"type": "text",
-					"top": 149,
+					"top": 156,
 					"left": 93,
 					"width": 136,
-					"height": 13,
+					"height": 16,
 					"class": "SmallLabel",
 					"textAlign": "left",
 					"text": "Voice"
 				},
 				"Company_FaxLabel": {
 					"type": "text",
-					"top": 149,
+					"top": 156,
 					"left": 243,
 					"width": 119,
-					"height": 13,
+					"height": 16,
 					"class": "SmallLabel",
 					"textAlign": "left",
 					"text": "<?5>"
 				},
 				"Company_EmailButton_i": {
 					"type": "pictureButton",
-					"top": 172,
+					"top": 182,
 					"left": 362,
 					"width": 20,
 					"height": 20,
@@ -179,7 +178,7 @@
 				},
 				"Company_WebButton_i": {
 					"type": "pictureButton",
-					"top": 203,
+					"top": 213,
 					"left": 362,
 					"width": 20,
 					"height": 20,
@@ -195,14 +194,14 @@
 				},
 				"Line1": {
 					"type": "line",
-					"top": 254,
+					"top": 261,
 					"left": 74,
 					"width": 308,
 					"stroke": "#AAAAAA"
 				},
 				"Company_InvoiceLabel": {
 					"type": "text",
-					"top": 241,
+					"top": 248,
 					"left": 19,
 					"width": 276,
 					"height": 16,
@@ -222,50 +221,45 @@
 				"Company_NameLabel": {
 					"type": "text",
 					"top": 21,
-					"left": 20,
-					"width": 66,
-					"height": 16,
-					"class": "LargeLabel",
+					"left": 19,
+					"width": 67,
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "Company:"
 				},
 				"Company_PhoneLabel": {
 					"type": "text",
 					"top": 130,
-					"left": 20,
-					"width": 66,
-					"height": 16,
-					"class": "LargeLabel",
+					"left": 19,
+					"width": 67,
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?4>"
 				},
 				"Company_EmailLabel": {
 					"type": "text",
-					"top": 174,
-					"left": 20,
-					"width": 66,
-					"height": 16,
-					"class": "LargeLabel",
+					"top": 181,
+					"left": 19,
+					"width": 67,
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?6>"
 				},
 				"Company_WebSiteLabel": {
 					"type": "text",
-					"top": 205,
-					"left": 20,
-					"width": 66,
-					"height": 16,
-					"class": "LargeLabel",
+					"top": 212,
+					"left": 19,
+					"width": 67,
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?7>"
 				},
 				"Company_TermsLabel": {
 					"type": "text",
-					"top": 272,
-					"left": 20,
-					"width": 91,
-					"height": 16,
-					"class": "LargeLabel",
+					"top": 277,
+					"left": 19,
+					"width": 92,
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?8>"
 				}

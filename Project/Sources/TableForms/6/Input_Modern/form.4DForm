@@ -34,11 +34,10 @@
 				"Invoices_SubtotalLabel": {
 					"type": "text",
 					"top": 298,
-					"left": 282,
-					"width": 116,
-					"height": 16,
+					"left": 259,
+					"width": 139,
 					"sizingY": "move",
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?5>"
 				},
@@ -47,10 +46,9 @@
 					"top": 21,
 					"left": 81,
 					"width": 52,
-					"height": 16,
 					"dataSource": "[Invoices:6]InvoiceNumber:3",
 					"dataSourceTypeHint": "integer",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"focusable": false,
 					"fill": "transparent",
@@ -64,17 +62,17 @@
 					},
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Invoice Date": {
 					"type": "input",
 					"top": 21,
 					"left": 399,
 					"width": 82,
-					"height": 16,
 					"dataSource": "[Invoices:6]InvoiceDate:4",
 					"dataSourceTypeHint": "date",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": "!0&9##/##/##",
@@ -83,7 +81,8 @@
 						"onBeforeKeystroke",
 						"onDataChange",
 						"onAfterKeystroke"
-					]
+					],
+					"multiline": "no"
 				},
 				"Invoices_NewContactButton_i": {
 					"type": "button",
@@ -161,11 +160,10 @@
 					"top": 298,
 					"left": 20,
 					"width": 92,
-					"height": 19,
 					"sizingY": "move",
 					"dataSource": "Invoices_LookupLineItemButton_i",
 					"text": "Lookup Item",
-					"class": "SmallControl",
+					"class": "SmallControl Fnd_ThemeHeight",
 					"focusable": false,
 					"method": "ObjectMethods/Invoices_LookupLineItemButton_i.4dm",
 					"events": [
@@ -177,42 +175,41 @@
 					"top": 328,
 					"left": 406,
 					"width": 85,
-					"height": 16,
 					"sizingY": "move",
 					"dataSource": "[Invoices:6]Tax:6",
 					"dataSourceTypeHint": "number",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"contextMenu": "none",
 					"method": "ObjectMethods/Invoice Tax.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Invoice Shipping": {
 					"type": "input",
 					"top": 358,
 					"left": 406,
 					"width": 85,
-					"height": 16,
 					"sizingY": "move",
 					"dataSource": "[Invoices:6]Shipping:7",
 					"dataSourceTypeHint": "number",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"contextMenu": "none",
 					"method": "ObjectMethods/Invoice Shipping.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Invoices_TermsPopup_at": {
 					"type": "combo",
-					"top": 386,
+					"top": 388,
 					"left": 72,
 					"width": 193,
-					"height": 20,
 					"sizingY": "move",
 					"dataSource": "Invoices_TermsPopup_at",
-					"class": "LargeField",
+					"class": "LargeField Fnd_ThemeHeight",
 					"method": "ObjectMethods/Invoices_TermsPopup_at.4dm",
 					"events": [
 						"onClick",
@@ -242,11 +239,10 @@
 					"top": 298,
 					"left": 406,
 					"width": 85,
-					"height": 16,
 					"sizingY": "move",
 					"dataSource": "[Invoices:6]Subtotal:5",
 					"dataSourceTypeHint": "number",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"focusable": false,
 					"fill": "transparent",
 					"enterable": false,
@@ -256,38 +252,36 @@
 					},
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Invoices_TaxLabel": {
 					"type": "text",
 					"top": 328,
-					"left": 282,
-					"width": 116,
-					"height": 16,
+					"left": 259,
+					"width": 139,
 					"sizingY": "move",
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?6>"
 				},
 				"Invoices_ShippingLabel": {
 					"type": "text",
 					"top": 358,
-					"left": 282,
-					"width": 116,
-					"height": 16,
+					"left": 259,
+					"width": 139,
 					"sizingY": "move",
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?7>"
 				},
 				"Invoices_TotalLabel": {
 					"type": "text",
 					"top": 388,
-					"left": 282,
-					"width": 116,
-					"height": 16,
+					"left": 273,
+					"width": 125,
 					"sizingY": "move",
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?8>"
 				},
@@ -296,11 +290,10 @@
 					"top": 388,
 					"left": 406,
 					"width": 85,
-					"height": 16,
 					"sizingY": "move",
 					"dataSource": "[Invoices:6]Total:8",
 					"dataSourceTypeHint": "number",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"focusable": false,
 					"fill": "transparent",
 					"enterable": false,
@@ -310,29 +303,29 @@
 					},
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Invoices_ContactName_t": {
 					"type": "input",
 					"top": 63,
 					"left": 92,
 					"width": 413,
-					"height": 16,
 					"dataSource": "Invoices_ContactName_t",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"focusable": false,
 					"fill": "transparent",
 					"enterable": false,
-					"contextMenu": "none"
+					"contextMenu": "none",
+					"multiline": "no"
 				},
 				"Invoices_TermsLabel": {
 					"type": "text",
 					"top": 388,
 					"left": 20,
 					"width": 45,
-					"height": 16,
 					"sizingY": "move",
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"text": "<?9>"
 				},
 				"Invoices_NumberLabel": {
@@ -340,17 +333,15 @@
 					"top": 21,
 					"left": 20,
 					"width": 53,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"text": "Number:"
 				},
 				"Invoices_DateLabel": {
 					"type": "text",
 					"top": 21,
-					"left": 217,
-					"width": 174,
-					"height": 16,
-					"class": "LargeLabel",
+					"left": 183,
+					"width": 208,
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "Date:"
 				},
@@ -359,13 +350,12 @@
 					"top": 63,
 					"left": 20,
 					"width": 64,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"text": "Customer:"
 				},
 				"Invoices_CalendarButton_i": {
 					"type": "pictureButton",
-					"top": 21,
+					"top": 24,
 					"left": 490,
 					"width": 16,
 					"height": 16,

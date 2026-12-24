@@ -31,9 +31,8 @@
 					"top": 21,
 					"left": 107,
 					"width": 154,
-					"height": 16,
 					"dataSource": "[Products:5]ProductNumber:2",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"textFormat": {
@@ -43,18 +42,18 @@
 					"events": [
 						"onDataChange"
 					],
-					"sizingX": "grow"
+					"sizingX": "grow",
+					"multiline": "no"
 				},
 				"Product List Price": {
 					"type": "input",
 					"top": 21,
 					"left": 365,
 					"width": 137,
-					"height": 16,
 					"sizingX": "move",
 					"dataSource": "[Products:5]ListPrice:5",
 					"dataSourceTypeHint": "number",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"contextMenu": "none",
 					"entryFilter": {
 						"$ref": "/SOURCES/filters.json#/Demo_StringFilter"
@@ -62,17 +61,17 @@
 					"method": "ObjectMethods/Product List Price.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Product Name": {
 					"type": "input",
 					"top": 51,
 					"left": 107,
 					"width": 395,
-					"height": 16,
 					"sizingX": "grow",
 					"dataSource": "[Products:5]ProductName:3",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -81,7 +80,8 @@
 					"method": "ObjectMethods/Product Name.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Product Description": {
 					"type": "input",
@@ -110,8 +110,7 @@
 					"top": 21,
 					"left": 20,
 					"width": 78,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"sizingX": "fixed",
 					"text": "Number:"
@@ -121,8 +120,7 @@
 					"top": 51,
 					"left": 20,
 					"width": 78,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"sizingX": "fixed",
 					"text": "Name:"
@@ -141,11 +139,10 @@
 				"Products_PriceLabel": {
 					"type": "text",
 					"top": 21,
-					"left": 272,
-					"width": 83,
-					"height": 16,
+					"left": 269,
+					"width": 86,
 					"sizingX": "move",
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?5>"
 				}

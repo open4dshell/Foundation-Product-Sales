@@ -1,6 +1,5 @@
 /* Added by Foundation for converted input forms. Change it to suit; Foundation will not replace it.
-   4D 20 and 21 LTS use the first rule only. systemRounded needs 4D 21 R5: in 21 R4 it draws no border.
-   For Windows, add a rule for (form-theme: fluent-ui) or (form-theme: win-classic). */
+   4D 20 and 21 LTS use the first rule only. systemRounded needs 4D 21 R5: in 21 R4 it draws no border. */
 .Fnd_ThemeField {
 	fill: automatic;
 	stroke: automatic;
@@ -10,5 +9,30 @@
 @media (form-theme: liquid-glass) {
 	.Fnd_ThemeField {
 		borderStyle: systemRounded;
+	}
+}
+
+@media (form-theme: fluent-ui) {
+	.Fnd_ThemeField {
+		borderStyle: system;
+	}
+}
+
+/* Height of single-line fields, and of the labels and buttons beside them. A height set in the form wins.
+   Fluent UI draws a field about 6 pixels taller than this, and allows no less than 19. */
+.Fnd_ThemeHeight {
+	height: 17;
+	verticalAlign: middle;
+}
+
+@media (form-theme: liquid-glass) {
+	.Fnd_ThemeHeight {
+		height: 24;
+	}
+}
+
+@media (form-theme: fluent-ui) {
+	.Fnd_ThemeHeight {
+		height: 19;
 	}
 }

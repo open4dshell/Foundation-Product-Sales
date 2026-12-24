@@ -2,13 +2,13 @@
 	"destination": "detailScreen",
 	"inheritedForm": "Fnd_IO_InputForm",
 	"windowSizingX": "fixed",
-	"windowMinHeight": 350,
+	"windowMinHeight": 372,
 	"rightMargin": 20,
 	"bottomMargin": 60,
 	"markerHeader": 15,
-	"markerBody": 200,
-	"markerBreak": 220,
-	"markerFooter": 240,
+	"markerBody": 215,
+	"markerBreak": 242,
+	"markerFooter": 262,
 	"events": [
 		"onLoad",
 		"onValidate",
@@ -35,9 +35,8 @@
 					"top": 21,
 					"left": 124,
 					"width": 104,
-					"height": 16,
 					"dataSource": "[Contacts:4]FirstName:2",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -46,16 +45,16 @@
 					"method": "ObjectMethods/ContactsFirstNameField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"ContactsLastNameField": {
 					"type": "input",
 					"top": 21,
 					"left": 244,
 					"width": 135,
-					"height": 16,
 					"dataSource": "[Contacts:4]LastName:3",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -64,16 +63,16 @@
 					"method": "ObjectMethods/ContactsLastNameField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"ContactsCompanyField": {
 					"type": "input",
-					"top": 63,
+					"top": 70,
 					"left": 124,
 					"width": 255,
-					"height": 16,
 					"dataSource": "[Contacts:4]Company:4",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -82,16 +81,16 @@
 					"method": "ObjectMethods/ContactsCompanyField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"ContactsAddressField": {
 					"type": "input",
-					"top": 94,
+					"top": 101,
 					"left": 124,
 					"width": 255,
-					"height": 16,
 					"dataSource": "[Contacts:4]Address:5",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -100,61 +99,61 @@
 					"method": "ObjectMethods/ContactsAddressField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Contacts_USCityField": {
 					"type": "input",
-					"top": 125,
+					"top": 132,
 					"left": 124,
 					"width": 97,
-					"height": 16,
 					"dataSource": "[Contacts:4]City:6",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"method": "ObjectMethods/Contacts_USCityField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Contacts_USStateField": {
 					"type": "input",
-					"top": 125,
+					"top": 132,
 					"left": 237,
 					"width": 42,
-					"height": 16,
 					"dataSource": "[Contacts:4]State:7",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"events": [
 						"onDataChange"
 					],
-					"method": "ObjectMethods/Contacts_USStateField.4dm"
+					"method": "ObjectMethods/Contacts_USStateField.4dm",
+					"multiline": "no"
 				},
 				"Contacts_USZipField": {
 					"type": "input",
-					"top": 125,
+					"top": 132,
 					"left": 295,
 					"width": 84,
-					"height": 16,
 					"dataSource": "[Contacts:4]PostalCode:8",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"method": "ObjectMethods/Contacts_USZipField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Contacts_OtherPostalField": {
 					"type": "input",
-					"top": 125,
+					"top": 132,
 					"left": 124,
 					"width": 60,
-					"height": 16,
 					"dataSource": "[Contacts:4]PostalCode:8",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -162,16 +161,16 @@
 					},
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Contacts_OtherCityField": {
 					"type": "input",
-					"top": 125,
+					"top": 132,
 					"left": 208,
 					"width": 84,
-					"height": 16,
 					"dataSource": "[Contacts:4]City:6",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -180,16 +179,16 @@
 					"method": "ObjectMethods/Contacts_OtherCityField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Contacts_OtherStateField": {
 					"type": "input",
-					"top": 125,
+					"top": 132,
 					"left": 308,
 					"width": 71,
-					"height": 16,
 					"dataSource": "[Contacts:4]State:7",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -198,16 +197,16 @@
 					"method": "ObjectMethods/Contacts_OtherStateField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"Contacts_CountryPopup_at": {
 					"type": "combo",
-					"top": 165,
+					"top": 180,
 					"left": 122,
 					"width": 259,
-					"height": 20,
 					"dataSource": "Contacts_CountryPopup_at",
-					"class": "LargeField",
+					"class": "LargeField Fnd_ThemeHeight",
 					"method": "ObjectMethods/Contacts_CountryPopup_at.4dm",
 					"events": [
 						"onClick",
@@ -216,12 +215,11 @@
 				},
 				"ContactsPhoneField": {
 					"type": "input",
-					"top": 198,
+					"top": 213,
 					"left": 124,
 					"width": 104,
-					"height": 16,
 					"dataSource": "[Contacts:4]Phone:10",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -230,16 +228,16 @@
 					"method": "ObjectMethods/ContactsPhoneField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"ContactsFaxField": {
 					"type": "input",
-					"top": 198,
+					"top": 213,
 					"left": 244,
 					"width": 135,
-					"height": 16,
 					"dataSource": "[Contacts:4]Fax:11",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -248,16 +246,16 @@
 					"method": "ObjectMethods/ContactsFaxField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"ContactsEmailField": {
 					"type": "input",
-					"top": 242,
+					"top": 264,
 					"left": 124,
 					"width": 228,
-					"height": 16,
 					"dataSource": "[Contacts:4]EmailAddress:12",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -266,16 +264,16 @@
 					"method": "ObjectMethods/ContactsEmailField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"ContactsWebSiteField": {
 					"type": "input",
-					"top": 273,
+					"top": 295,
 					"left": 124,
 					"width": 228,
-					"height": 16,
 					"dataSource": "[Contacts:4]Web Site:13",
-					"class": "LargeField Fnd_ThemeField",
+					"class": "LargeField Fnd_ThemeField Fnd_ThemeHeight",
 					"textAlign": "left",
 					"contextMenu": "none",
 					"entryFilter": {
@@ -284,14 +282,15 @@
 					"method": "ObjectMethods/ContactsWebSiteField.4dm",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"ContactsNotesField": {
 					"type": "input",
 					"top": 38,
 					"left": 402,
 					"width": 272,
-					"height": 96,
+					"height": 103,
 					"sizingX": "grow",
 					"dataSource": "[Contacts:4]Notes:14",
 					"class": "LargeField Fnd_ThemeField",
@@ -316,57 +315,57 @@
 				},
 				"Contacts_FirstNameLabel": {
 					"type": "text",
-					"top": 40,
+					"top": 47,
 					"left": 123,
 					"width": 105,
-					"height": 13,
+					"height": 16,
 					"class": "SmallLabel",
 					"textAlign": "left",
 					"text": "<?2>"
 				},
 				"Text11": {
 					"type": "text",
-					"top": 40,
+					"top": 47,
 					"left": 242,
 					"width": 138,
-					"height": 13,
+					"height": 16,
 					"class": "SmallLabel",
 					"textAlign": "left",
 					"text": "<?3>"
 				},
 				"Contacts_USCityLabel": {
 					"type": "text",
-					"top": 144,
+					"top": 158,
 					"left": 123,
 					"width": 108,
-					"height": 13,
+					"height": 16,
 					"class": "SmallLabel",
 					"textAlign": "left",
 					"text": "<?6>"
 				},
 				"Contacts_VoiceLabel": {
 					"type": "text",
-					"top": 217,
+					"top": 239,
 					"left": 123,
 					"width": 104,
-					"height": 13,
+					"height": 16,
 					"class": "SmallLabel",
 					"textAlign": "left",
 					"text": "Daytime"
 				},
 				"Text16": {
 					"type": "text",
-					"top": 217,
+					"top": 239,
 					"left": 243,
 					"width": 136,
-					"height": 13,
+					"height": 16,
 					"class": "SmallLabel",
 					"textAlign": "left",
 					"text": "<?11>"
 				},
 				"Contacts_EmailButton_i": {
 					"type": "pictureButton",
-					"top": 240,
+					"top": 265,
 					"left": 362,
 					"width": 20,
 					"height": 20,
@@ -382,7 +381,7 @@
 				},
 				"Contacts_WebButton_i": {
 					"type": "pictureButton",
-					"top": 271,
+					"top": 296,
 					"left": 362,
 					"width": 20,
 					"height": 20,
@@ -398,7 +397,7 @@
 				},
 				"Contacts_InvoicesLabel": {
 					"type": "text",
-					"top": 149,
+					"top": 163,
 					"left": 399,
 					"width": 226,
 					"height": 16,
@@ -407,40 +406,40 @@
 				},
 				"Contacts_OtherCityLabel": {
 					"type": "text",
-					"top": 144,
+					"top": 158,
 					"left": 207,
 					"width": 86,
-					"height": 13,
+					"height": 16,
 					"class": "SmallLabel",
 					"textAlign": "left",
 					"text": "<?6>"
 				},
 				"Contacts_OtherStateLabel": {
 					"type": "text",
-					"top": 144,
+					"top": 158,
 					"left": 307,
 					"width": 73,
-					"height": 13,
+					"height": 16,
 					"class": "SmallLabel",
 					"textAlign": "left",
 					"text": "<?7>"
 				},
 				"Contacts_OtherPostalLabel": {
 					"type": "text",
-					"top": 144,
+					"top": 158,
 					"left": 123,
 					"width": 80,
-					"height": 13,
+					"height": 16,
 					"class": "SmallLabel",
 					"textAlign": "left",
 					"text": "<?8>"
 				},
 				"Contacts_USZipLabel": {
 					"type": "input",
-					"top": 144,
+					"top": 158,
 					"left": 294,
 					"width": 86,
-					"height": 13,
+					"height": 16,
 					"dataSource": "Contacts_PostalCodeLabel_t",
 					"class": "SmallLabel",
 					"focusable": false,
@@ -451,10 +450,10 @@
 				},
 				"Contacts_USStateLabel": {
 					"type": "input",
-					"top": 144,
+					"top": 158,
 					"left": 236,
 					"width": 54,
-					"height": 13,
+					"height": 16,
 					"dataSource": "Contacts_StateLabel_t",
 					"class": "SmallLabel",
 					"focusable": false,
@@ -465,10 +464,10 @@
 				},
 				"Contacts-Invoices": {
 					"type": "subform",
-					"top": 171,
+					"top": 186,
 					"left": 401,
 					"width": 290,
-					"height": 119,
+					"height": 126,
 					"sizingY": "grow",
 					"detailForm": "Fnd_Incl_List",
 					"dataSourceTypeHint": "object",
@@ -479,68 +478,61 @@
 					"top": 21,
 					"left": 20,
 					"width": 96,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "Name"
 				},
 				"Contacts_CompanyLabel": {
 					"type": "text",
-					"top": 63,
+					"top": 70,
 					"left": 20,
 					"width": 96,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?4>"
 				},
 				"Contacts_AddressLabel": {
 					"type": "text",
-					"top": 94,
+					"top": 101,
 					"left": 20,
 					"width": 96,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?5>"
 				},
 				"Contacts_CountryLabel": {
 					"type": "text",
-					"top": 167,
+					"top": 180,
 					"left": 20,
 					"width": 96,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?9>"
 				},
 				"Contacts_PhoneLabel": {
 					"type": "text",
-					"top": 198,
+					"top": 213,
 					"left": 20,
 					"width": 96,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?10>"
 				},
 				"Contacts_EmailLabel": {
 					"type": "text",
-					"top": 242,
+					"top": 264,
 					"left": 20,
 					"width": 96,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?12>"
 				},
 				"Contacts_WebSiteLabel": {
 					"type": "text",
-					"top": 272,
+					"top": 295,
 					"left": 20,
 					"width": 96,
-					"height": 16,
-					"class": "LargeLabel",
+					"class": "LargeLabel Fnd_ThemeHeight",
 					"textAlign": "right",
 					"text": "<?13>"
 				}
